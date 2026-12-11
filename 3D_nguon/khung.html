@@ -41,11 +41,11 @@ button,select{flex:none;padding:7px 10px;white-space:nowrap}#ti{display:inline-b
 body.info aside{display:block}aside .tb{display:table;position:static;width:100%;margin:0 0 6px;max-width:none}
 }
 </style></head><body><div id="v"></div>
-<header><div><h1>Mô hình 3D vận hành doanh nghiệp NASA – 14 quy trình ISO (R00 · 11/12/2026)</h1>
-<div class="s">Tòa nhà 3 tầng minh họa các phòng ban theo Sổ tay quy trình NASA-ST01 · nhân viên di chuyển mang hồ sơ, tiền, vật tư, trình duyệt giữa các phòng đúng theo các bước QT-01 → QT-14 · bấm vào phòng để xem chức năng và đề xuất AI agent · chữ tím = đề xuất</div></div>
+<header><div><h1>Mô hình 3D vận hành doanh nghiệp NASA – 14 quy trình ISO (R01 · 11/12/2026)</h1>
+<div class="s">Tòa nhà 2 tầng minh họa các phòng ban theo Sổ tay quy trình NASA-ST01 · nhân viên di chuyển mang hồ sơ, tiền, vật tư, trình duyệt giữa các phòng đúng theo các bước QT-01 → QT-14 · bấm vào phòng để xem chức năng và đề xuất AI agent · chữ tím = đề xuất</div></div>
 <div class="co"><b>Công ty TNHH Kỹ thuật và<br>Thương mại Dịch vụ NASA</b><br>Hệ thống quản lý ISO 9001<br>Thực hiện: DQD</div><img class="lg" src="/*LOGO*/" alt="NASA"></header>
 <div id="cap"></div>
-<table class="tb"><tr><th colspan=2>Mô hình vận hành · 3D R00 · 11/12/2026</th></tr><tr><td>Đơn vị</td><td>Công ty TNHH Kỹ thuật và Thương mại Dịch vụ NASA</td></tr><tr><td>Căn cứ</td><td>Sổ tay NASA-ST01, 14 bản tóm tắt QT-01…QT-14, DM01</td></tr><tr><td>Phạm vi</td><td id="pv"></td></tr><tr><td>Người thực hiện</td><td>DQD</td></tr></table>
+<table class="tb"><tr><th colspan=2>Mô hình vận hành · 3D R01 · 11/12/2026</th></tr><tr><td>Đơn vị</td><td>Công ty TNHH Kỹ thuật và Thương mại Dịch vụ NASA</td></tr><tr><td>Căn cứ</td><td>Sổ tay NASA-ST01, 14 bản tóm tắt QT-01…QT-14, DM01</td></tr><tr><td>Phạm vi</td><td id="pv"></td></tr><tr><td>Người thực hiện</td><td>DQD</td></tr></table>
 <aside>
 <h4 style="margin-top:2px">Quy trình</h4>
 <select id="qt" style="width:100%"></select>
@@ -55,9 +55,9 @@ body.info aside{display:block}aside .tb{display:table;position:static;width:100%
 <h4>Chú giải luồng</h4><div id="lg"></div>
 <div class="lgd"><i style="background:#16a34a"></i>Phòng đã có skill AI hỗ trợ</div><div class="lgd"><i style="background:#94a3b8"></i>Chưa có skill – cần xây agent</div>
 <div class="lgd pp">Chữ tím: đề xuất, chưa có trong quy trình ban hành</div>
-<div class="note">Bố trí phòng trong tòa nhà là sơ đồ minh họa để thể hiện liên kết, không phải mặt bằng văn phòng thực tế. Tầng 1: sản xuất, kho, giao nhận, dịch vụ, công trường; tầng 2: kinh doanh, kỹ thuật, mua hàng, ban dự án, kế toán; tầng 3: ban giám đốc, kiểm soát tài liệu, trung tâm AI. Máy tính: giữ chuột trái để xoay, chuột phải để dời, cuộn để phóng to. Điện thoại: 1 ngón xoay, 2 ngón phóng to và dời.</div>
+<div class="note">Bố trí phòng trong tòa nhà là sơ đồ minh họa để thể hiện liên kết, không phải mặt bằng văn phòng thực tế. Tầng 1: sản xuất, kho, giao nhận, dịch vụ, công trường, lưu trữ tài liệu, phòng họp giao ban; tầng 2: ban giám đốc, kinh doanh, kỹ thuật, mua hàng, ban dự án, kế toán, trung tâm AI. Máy tính: giữ chuột trái để xoay, chuột phải để dời, cuộn để phóng to. Điện thoại: 1 ngón xoay, 2 ngón phóng to và dời.</div>
 </aside>
-<nav><div class="vws"><button data-v="iso" class="on">Phối cảnh</button><button data-v="f0">Tầng 1</button><button data-v="f1">Tầng 2</button><button data-v="f2">Tầng 3</button><button data-v="ct">Công trường</button><button data-v="all">Toàn cảnh</button></div><span class="sep"></span>
+<nav><div class="vws"><button data-v="iso" class="on">Phối cảnh</button><button data-v="f0">Tầng 1</button><button data-v="f1">Tầng 2</button><button data-v="ct">Công trường</button><button data-v="all">Toàn cảnh</button></div><span class="sep"></span>
 <div class="tgs"><button id="ti">Thông tin</button><button id="tx" class="on">Tách tầng</button><button id="tw">Vách cao</button><button id="ta" class="on">Luồng</button><button id="tl" class="on">Chữ</button></div><span class="sep"></span>
 <div class="pl"><button id="md" class="on">Kịch bản 1 dự án</button><button id="pv1">Lùi</button><button id="pp" class="on">Dừng</button><button id="nx">Tới</button><button id="sp">Tốc độ 1×</button></div></nav>
 /*THREE*/
@@ -71,13 +71,13 @@ const C=new THREE.PerspectiveCamera(40,1,0.3,3000);const ctl=new THREE.OrbitCont
 S.add(new THREE.HemisphereLight(0xffffff,0x8a8f99,0.9));const dl=new THREE.DirectionalLight(0xffffff,0.45);dl.position.set(-60,140,80);S.add(dl);
 
 const DEP={};D.phong_ban.forEach(d=>DEP[d.id]=d);const KIND=D.loai_luong;const QT={};D.quy_trinh.forEach(q=>QT[q.ma]=q);
-const FH0=4.2,FHX=13;let fh=FHX,fhT=FHX,SPD=1,maxF=2,qtF='',sel=null;
+const FH0=4.2,FHX=13;let fh=FHX,fhT=FHX,SPD=1,maxF=1,qtF='',sel=null;
 const mats={};function M(c,o){o=o??1;const k=c+'|'+o;if(mats[k])return mats[k];const m=new THREE.MeshLambertMaterial({color:new THREE.Color(c)});if(o<1){m.transparent=true;m.opacity=o;m.depthWrite=false}return mats[k]=m}
 const BOX=new THREE.BoxGeometry(1,1,1);
 function box(par,x1,y1,x2,y2,z1,z2,mat){const m=new THREE.Mesh(BOX,mat);m.scale.set(Math.max(.01,x2-x1),Math.max(.01,z2-z1),Math.max(.01,y2-y1));m.position.set((x1+x2)/2,(z1+z2)/2,-(y1+y2)/2);par.add(m);return m}
 const lighten=(c,t)=>'#'+new THREE.Color(c).lerp(new THREE.Color('#ffffff'),t).getHexString();
 const hasSkill=d=>d.agent&&d.agent.co_skill&&d.agent.co_skill.length>0;
-const isExt=p=>p.x<-0.4||p.x>60.4||p.y<-0.4||p.y>30.4;
+const isExt=p=>p.x<-0.4||p.x>84.4||p.y<-0.4||p.y>30.4;
 
 /* ---------- nhãn chữ ---------- */
 function sprite(lines,border,h){const cv=document.createElement('canvas'),cx=cv.getContext('2d');const px=44,pad=14,lh=px*1.25;
@@ -90,7 +90,7 @@ function sprite(lines,border,h){const cv=document.createElement('canvas'),cx=cv.
  sp.scale.set(h*w/H,h,1);sp.renderOrder=10;return sp}
 
 /* ---------- tầng, phòng ---------- */
-const FL=[0,1,2].map(f=>{const g=new THREE.Group(),walls=new THREE.Group(),hi=new THREE.Group(),lab=new THREE.Group();hi.visible=false;g.add(walls,hi,lab);S.add(g);return {g,walls,hi,lab}});
+const FL=[0,1].map(f=>{const g=new THREE.Group(),walls=new THREE.Group(),hi=new THREE.Group(),lab=new THREE.Group();hi.visible=false;g.add(walls,hi,lab);S.add(g);return {g,walls,hi,lab}});
 const MW=M('#e2e7ee'),MWH=M('#b9c7d8',.45),MDESK=M('#c8b79a'),MPC=M('#334155'),MSTEEL=M('#94a3b8');
 const pick=[];
 function wallSeg(F,ax,ay,bx,by,gap){const H=ay===by,segs=gap?[[H?ax:ay,gap[0]],[gap[1],H?bx:by]]:[[H?ax:ay,H?bx:by]];
@@ -99,46 +99,46 @@ function doorOf(d){if(d.ngoai)return {x:d.cua[0],y:d.cua[1]};const [x1,y1,x2,y2]
 function spotsOf(d,n){const [x1,y1,x2,y2]=d.rect,c=[];const south=y2<=13.01;
  for(let y=south?y1+2.4:y1+3.4;y<=(south?y2-3.2:y2-2.2);y+=3.2)for(let x=x1+2.2;x<=x2-2;x+=3.2)c.push([x,y]);
  if(!c.length)c.push([(x1+x2)/2,(y1+y2)/2]);const out=[];for(let i=0;i<n;i++)out.push(c[Math.floor((i+.5)*c.length/n)%c.length]);return out}
-for(const F of FL){box(F.g,-0.3,-0.3,60.3,30.3,-0.35,0,M('#d5dae0'));box(F.g,0,13,60,17,0,.03,M('#edf0f3'));box(F.g,0,17,6,30,0,.03,M('#e5e7eb'));box(F.g,0,0,6,13,0,.04,M('#dfe3e8'));
- wallSeg(F,60,13,60,17);wallSeg(F,0,0,0,30);wallSeg(F,0,0,6,0);wallSeg(F,0,13,6,13,[2.5,4.5]);wallSeg(F,6,0,6,13,[9,11]);wallSeg(F,0,30,6,30)}
+for(const F of FL){box(F.g,-0.3,-0.3,84.3,30.3,-0.35,0,M('#d5dae0'));box(F.g,0,13,84,17,0,.03,M('#edf0f3'));box(F.g,0,17,6,30,0,.03,M('#e5e7eb'));box(F.g,0,0,6,13,0,.04,M('#dfe3e8'));
+ wallSeg(F,84,13,84,17);wallSeg(F,0,0,0,30);wallSeg(F,0,0,6,0);wallSeg(F,0,13,6,13,[2.5,4.5]);wallSeg(F,6,0,6,13,[9,11]);wallSeg(F,0,30,6,30)}
 for(const d of D.phong_ban){if(d.ngoai)continue;const F=FL[d.tang],[x1,y1,x2,y2]=d.rect;
  const fm=new THREE.MeshLambertMaterial({color:new THREE.Color(lighten(d.mau,.72))});const fl=box(F.g,x1+.06,y1+.06,x2-.06,y2-.06,0,.06,fm);fl.userData.dept=d.id;pick.push(fl);d._floor=fl;
  const dr=doorOf(d),g=[dr.x-.9,dr.x+.9];
- wallSeg(F,x1,y1,x2,y1,dr.y===17?g:(d.id==='GIAONHAN'?[49.5,58.5]:null));wallSeg(F,x1,y2,x2,y2,dr.y===13?g:(d.id==='SANH'?[10,12]:null));wallSeg(F,x1,y1,x1,y2);wallSeg(F,x2,y1,x2,y2);
+ wallSeg(F,x1,y1,x2,y1,dr.y===17?g:(d.id==='GIAONHAN'?[53.5,64.5]:null));wallSeg(F,x1,y2,x2,y2,dr.y===13?g:(d.id==='SANH'?[10,12]:null));wallSeg(F,x1,y1,x1,y2);wallSeg(F,x2,y1,x2,y2);
  furnish(F,d);
  const l2=d.chu_tri.length?'Chủ trì '+d.chu_tri.join(', '):(d.phoi_hop.length?'Phối hợp '+d.phoi_hop.length+' quy trình':'');
  const l3=d.de_xuat?['Đề xuất, chưa ban hành','#6b21a8']:(hasSkill(d)?['AI: đã có skill hỗ trợ','#15803d']:['AI: chưa có skill','#64748b']);
  const sp=sprite([[d.ten,d.de_xuat?'#6b21a8':'#14202e'],[l2,'#4a5a6c'],l3].filter(l=>l[0]),d.mau,3.0);sp.position.set((x1+x2)/2,4.2,-(y1+y2)/2);sp.userData.dept=d.id;F.lab.add(sp);d._sp=sp}
 function furnish(F,d){const [x1,y1,x2,y2]=d.rect,cx=(x1+x2)/2,cy=(y1+y2)/2,g=F.g;
  if(d.id==='XUONG'){box(g,8,2,20,3.4,0,1.1,M('#7c8da3'));box(g,8,5,14,7,0,1.4,M('#5b6b80'));box(g,16,5,20,7.5,0,1.6,M('#64748b'));box(g,22,2,28,4,0,.9,M('#d6c7a1'));box(g,22,2.1,28,3.9,.9,1.4,M('#e8ecf1'));box(g,23,7,28,10,0,2.2,M('#94a3b8'));return}
- if(d.id==='KHO'){for(let i=0;i<3;i++){box(g,32,2+i*3.4,46,2.9+i*3.4,0,3,MSTEEL);for(let k=0;k<5;k++)box(g,32.5+k*2.7,2.1+i*3.4,34+k*2.7,2.8+i*3.4,.1,.9+((k+i)%3)*.6,M('#d9a066'))}return}
- if(d.id==='GIAONHAN'){box(g,49,2,52,4,0,.15,M('#a3a3a3'));box(g,49.2,2.2,51.8,3.8,.15,1.3,M('#e0a458'));box(g,55,6,58,8,0,.15,M('#a3a3a3'));box(g,55.2,6.2,57.8,7.8,.15,1,M('#e0a458'));return}
+ if(d.id==='KHO'){for(let i=0;i<3;i++){box(g,34,2+i*3.4,50,2.9+i*3.4,0,3,MSTEEL);for(let k=0;k<5;k++)box(g,34.5+k*3.1,2.1+i*3.4,36+k*3.1,2.8+i*3.4,.1,.9+((k+i)%3)*.6,M('#d9a066'))}return}
+ if(d.id==='GIAONHAN'){box(g,54,4,57,6,0,.15,M('#a3a3a3'));box(g,54.2,4.2,56.8,5.8,.15,1.3,M('#e0a458'));box(g,61,7,64,9,0,.15,M('#a3a3a3'));box(g,61.2,7.2,63.8,8.8,.15,1,M('#e0a458'));return}
  if(d.id==='HOPDA'||d.id==='HOPLD'){box(g,cx-4,cy-1.2,cx+4,cy+1.2,0,.78,MDESK);return}
  if(d.id==='SANH'){box(g,8,20,14,21,0,1.1,M('#8b6b4a'));box(g,8,25,10,28,0,.5,M('#64748b'));return}
- if(d.id==='AIHUB'){for(let i=0;i<5;i++)box(g,33+i*2.2,27,34.2+i*2.2,28.6,0,2.2,M('#5b21b6'));box(g,48,27.5,58,28,.8,2.6,M('#1e1b4b'));return}
- if(d.id==='ISO'){for(let i=0;i<4;i++)box(g,8+i*5,28,12+i*5,29,0,2.2,M('#a5b4c4'))}
- if(d.id==='BAOHANH')box(g,24,27,29,28.5,0,.9,M('#64748b'));
+ if(d.id==='AIHUB'){for(let i=0;i<5;i++)box(g,64+i*2.2,27,65.2+i*2.2,28.6,0,2.2,M('#5b21b6'));box(g,76,27.5,83,28,.8,2.6,M('#1e1b4b'));return}
+ if(d.id==='ISO'){for(let i=0;i<3;i++)box(g,68+i*5.5,.6,72.5+i*5.5,1.4,0,2.2,M('#a5b4c4'))}
+ if(d.id==='BAOHANH')box(g,26,27,31,28.5,0,.9,M('#64748b'));
  const n=(d.vai_tro||[]).reduce((s,r)=>s+r.sl,0);for(const [x,y] of spotsOf(d,Math.max(1,n))){box(g,x-.7,y+.3,x+.7,y+1,0,.75,MDESK);box(g,x-.3,y+.75,x+.3,y+.82,.75,1.15,MPC)}}
 /* cầu thang: dựng theo chiều cao 1 tầng = 1, co giãn theo fh */
-const ST=[0,1].map(f=>{const g=new THREE.Group();S.add(g);const m=M('#a8b3c2');const n=12,dy=11.5/n;
+const ST=[0].map(f=>{const g=new THREE.Group();S.add(g);const m=M('#a8b3c2');const n=12,dy=11.5/n;
  for(let i=0;i<n;i++){box(g,.3,17.5+i*dy,2.7,17.5+(i+1)*dy,(i+1)*.5/n-.012,(i+1)*.5/n,m);box(g,3.3,29-(i+1)*dy,5.7,29-i*dy,.5+(i+1)*.5/n-.012,.5+(i+1)*.5/n,m)}
  box(g,0.2,29,5.8,30,.488,.5,m);return g});
 {const sp=sprite([['Cầu thang bộ','#14202e']],'#64748b',1.5);sp.position.set(3,2.6,-24);FL[0].lab.add(sp)}
 
 /* ---------- bên ngoài ---------- */
-{const gr=new THREE.Mesh(new THREE.PlaneGeometry(280,170),M('#c9cfc2'));gr.rotation.x=-Math.PI/2;gr.position.set(40,-0.4,-8);S.add(gr);
- const rd=M('#8a8f96');box(S,-10,-10,90,-6,-.39,-.36,rd);box(S,-10,-18,-6,36,-.39,-.36,rd);box(S,-10,32,72,36,-.39,-.36,rd);box(S,68,-6,72,36,-.39,-.36,rd);box(S,100,16,104,24,-.39,-.36,rd);box(S,52,-6,56,0,-.39,-.36,rd)}
+{const gr=new THREE.Mesh(new THREE.PlaneGeometry(310,170),M('#c9cfc2'));gr.rotation.x=-Math.PI/2;gr.position.set(52,-0.4,-8);S.add(gr);
+ const rd=M('#8a8f96');box(S,-10,-10,112,-6,-.39,-.36,rd);box(S,-10,-18,-6,36,-.39,-.36,rd);box(S,-10,32,94,36,-.39,-.36,rd);box(S,90,-6,94,36,-.39,-.36,rd);box(S,125,16,129,24,-.39,-.36,rd);box(S,57,-6,61,0,-.39,-.36,rd)}
 for(const d of D.phong_ban){if(!d.ngoai)continue;const [x1,y1,x2,y2]=d.rect;
  if(d.id==='CONGTRUONG'){box(S,x1,y1,x2,y2,-.36,-.2,M('#b8ad99'));const m=M('#e6edf5'),c=M('#94a3b8');
-  for(const [x,y] of [[84,-10],[106,-10],[84,10],[106,10],[95,-10],[95,10]])box(S,x-.2,y-.2,x+.2,y+.2,0,5,c);box(S,84,-10,106,-9.8,0,4,m);box(S,84,-10,84.2,10,0,4,m);box(S,84,9.8,96,10,0,4,m);box(S,90,-4,100,4,0,.2,M('#cbd5e1'));
-  box(S,86,-2,88,2,0,1.6,M('#eab308'));const fl=box(S,x1,y1,x2,y2,-.21,-.2,M('#b8ad99'));fl.userData.dept=d.id;pick.push(fl);d._floor=fl}
+  for(const [x,y] of [[106,-10],[128,-10],[106,10],[128,10],[117,-10],[117,10]])box(S,x-.2,y-.2,x+.2,y+.2,0,5,c);box(S,106,-10,128,-9.8,0,4,m);box(S,106,-10,106.2,10,0,4,m);box(S,106,9.8,118,10,0,4,m);box(S,112,-4,122,4,0,.2,M('#cbd5e1'));
+  box(S,108,-2,110,2,0,1.6,M('#eab308'));const fl=box(S,x1,y1,x2,y2,-.21,-.2,M('#b8ad99'));fl.userData.dept=d.id;pick.push(fl);d._floor=fl}
  else{const fm=new THREE.MeshLambertMaterial({color:new THREE.Color(lighten(d.mau,.5)),transparent:true,opacity:.9});const b=box(S,x1,y1,x2,y2,0,4,fm);b.userData.dept=d.id;pick.push(b);d._floor=b}
  const sp=sprite([[d.ten,'#14202e'],['Bên ngoài · '+d.phoi_hop.join(', '),'#4a5a6c']],d.mau,3.2);sp.position.set((x1+x2)/2,d.id==='CONGTRUONG'?7.5:6.8,-(y1+y2)/2);sp.userData.ext=1;S.add(sp);d._lab=sp;d._sp=sp}
 
 /* ---------- xe tải ---------- */
 function mkTruck(c){const g=new THREE.Group();const cab=new THREE.Mesh(BOX,M('#e2e8f0'));cab.scale.set(2.2,2.1,1.8);cab.position.set(0,1.35,2.4);
  const cg=new THREE.Mesh(BOX,M(c));cg.scale.set(2.4,2.5,4.6);cg.position.set(0,1.55,-.9);const ch=new THREE.Mesh(BOX,M('#334155'));ch.scale.set(2.2,.4,6.6);ch.position.set(0,.4,.3);g.add(cab,cg,ch);g.scale.setScalar(.9);S.add(g);return g}
-const TRUCK={GN:{g:mkTruck('#15803d'),home:{x:54,y:-3},busy:false},NCC:{g:mkTruck('#a16207'),home:{x:-12,y:-14},busy:false}};
+const TRUCK={GN:{g:mkTruck('#15803d'),home:{x:59,y:-3},busy:false},NCC:{g:mkTruck('#a16207'),home:{x:-12,y:-14},busy:false}};
 for(const k in TRUCK){const t=TRUCK[k];t.pos={...t.home};t.g.position.set(t.pos.x,0,-t.pos.y)}
 
 /* ---------- nhân viên ---------- */
@@ -150,7 +150,7 @@ function mkPerson(d,r){const g=new THREE.Group();let hit;
   const hd=new THREE.Mesh(new THREE.SphereGeometry(.19,12,10),SKIN);hd.position.y=1.55;g.add(lg,hit,hd);if(LEAD.has(r.id)){const cp=new THREE.Mesh(BOX,CAP);cp.scale.set(.4,.1,.4);cp.position.y=1.73;g.add(cp)}}
  const tk=new THREE.Group();tk.position.y=2.15;tk.visible=false;g.add(tk);g.scale.setScalar(1.3);S.add(g);return {g,hit,tk}}
 for(const d of D.phong_ban){const rs=d.vai_tro||[];const n=rs.reduce((s,r)=>s+r.sl,0);if(!n)continue;
- let sp;if(d.ngoai){const [cx,cy]=d.cua;sp=[];const dx=d.id==='KIEMDINH'?0:(cx<0?1.6:-1.6),dy=d.id==='KIEMDINH'?-1.6:0;for(let i=0;i<n;i++)sp.push(d.id==='CONGTRUONG'?[88+i*3,0+(i%2)*3]:[cx+dx*(1+i*.4)+(dy?(i-n/2)*1.3:0),cy+dy+(dx?(i-n/2)*1.3:0)])}
+ let sp;if(d.ngoai){const [cx,cy]=d.cua;sp=[];const dx=d.id==='KIEMDINH'?0:(cx<0?1.6:-1.6),dy=d.id==='KIEMDINH'?-1.6:0;for(let i=0;i<n;i++)sp.push(d.id==='CONGTRUONG'?[110+i*3,0+(i%2)*3]:[cx+dx*(1+i*.4)+(dy?(i-n/2)*1.3:0),cy+dy+(dx?(i-n/2)*1.3:0)])}
  else sp=spotsOf(d,n).map(([x,y])=>[x,y-.2]);
  let i=0;for(const r of rs)for(let k=0;k<r.sl;k++){const p=sp[i++];const o=mkPerson(d,r);const w={...o,d:d.id,role:r.id,ten:r.ten,home:{x:p[0],y:p[1],f:d.ngoai?0:d.tang},at:d.id,path:null,i:0,busy:false,task:'',ph:Math.random()*6};
   w.pos={...w.home};o.hit.userData.w=w;WK.push(w)}}
@@ -166,7 +166,7 @@ function route(dA,pA,dB,pB){const A=DEP[dA],B=DEP[dB];
  if(dA===dB&&!A.ngoai)return [pA,pB];
  if(A.ngoai&&B.ngoai){const a=[pA,P(A.cua[0],A.cua[1],0),...A.duong.map(q=>P(q[0],q[1],0))],b=[pB,P(B.cua[0],B.cua[1],0),...B.duong.map(q=>P(q[0],q[1],0))];return dA===dB?[pA,pB]:a.concat(b.reverse())}
  const a=chain(A,pA),b=chain(B,pB).reverse();const fa=A.ngoai?0:A.tang,fb=B.ngoai?0:B.tang;return fa===fb?a.concat(b):a.concat(stairs(fa,fb),b)}
-function spotIn(d,near){if(d.ngoai){if(d.id==='CONGTRUONG')return P(88+Math.random()*12,-6+Math.random()*12,0);const [x,y]=d.cua;return d.id==='KIEMDINH'?P(x+(Math.random()-.5)*3,y-1.5,0):P(x+(x<0?1.4:-1.4),y+(Math.random()-.5)*3,0)}
+function spotIn(d,near){if(d.ngoai){if(d.id==='CONGTRUONG')return P(110+Math.random()*12,-6+Math.random()*12,0);const [x,y]=d.cua;return d.id==='KIEMDINH'?P(x+(Math.random()-.5)*3,y-1.5,0):P(x+(x<0?1.4:-1.4),y+(Math.random()-.5)*3,0)}
  const [x1,y1,x2,y2]=d.rect;return P(x1+2+Math.random()*(x2-x1-4),y1+2.5+Math.random()*(y2-y1-5),d.tang)}
 function go(w,dest,destDep,cb){w.path=route(w.at,{...w.pos},destDep,dest);w.i=1;w.at=destDep;w.cb=cb}
 
@@ -201,7 +201,7 @@ function runFlow(fl,done){active++;const fin=()=>{active--;done&&done()};
   ps.forEach((w,i)=>{w.busy=true;w.task=fl.nd;setToken(w,i===0?fl:null);const [x,y]=sp[i];const t=[H.rect[0]+3+((i%5)*((H.rect[2]-H.rect[0]-6)/4)),(H.rect[1]+H.rect[3])/2+(i<5?-1.8:1.8)];
    go(w,P(t[0],t[1],H.tang),fl.den,()=>{if(--n===0){pulse(fl.den,KIND[fl.loai].mau);later(()=>{ps.forEach(v=>{setToken(v,null);go(v,v.home,v.d,()=>{v.busy=false;v.task=''})});fin()},2600)}})});return}
  if(fl.xe){const t=fl.tu==='NCC'?TRUCK.NCC:TRUCK.GN;if(t.busy){later(fin,800);return}t.busy=true;
-  const toSite=[P(54,-3,0),P(54,-8,0),P(82,-8,0),P(87,-3,0)],fromNcc=[P(-12,-14,0),P(-8,-10,0),P(-8,-8,0),P(52,-8,0),P(54,-3,0)];
+  const toSite=[P(59,-3,0),P(59,-8,0),P(104,-8,0),P(109,-3,0)],fromNcc=[P(-12,-14,0),P(-8,-10,0),P(-8,-8,0),P(57,-8,0),P(59,-3,0)];
   let out,back,carryOut;if(fl.tu==='NCC'){out=fromNcc;back=[...fromNcc].reverse();carryOut=true}else if(fl.den==='CONGTRUONG'){out=toSite;back=[...toSite].reverse();carryOut=true}else{out=toSite;back=[...toSite].reverse();carryOut=false}
   t.path=out;t.i=1;t.lab&&t.g.remove(t.lab);const lab=sprite([[fl.bm,KIND.goods.mau]],KIND.goods.mau,1.1);lab.position.y=4.4;
   if(carryOut)t.g.add(lab);t.cb=()=>{pulse(fl.den,KIND.goods.mau);if(!carryOut)t.g.add(lab);later(()=>{t.path=back;t.i=1;t.cb=()=>{t.g.remove(lab);t.busy=false;if(!carryOut)pulse(fl.den==='KHO'?'KHO':fl.den,KIND.goods.mau)};if(carryOut)t.g.remove(lab);if(!carryOut)fin()},1500);if(carryOut)fin()};return}
@@ -246,9 +246,9 @@ function showDept(id){const d=DEP[id];sel=id;const ins=D.luong.filter(l=>l.den==
 document.addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;if(c.dataset.q)setQT(c.dataset.q);if(c.dataset.d)showDept(c.dataset.d)});
 $('#qt').onchange=e=>setQT(e.target.value);
 
-const VW={iso:()=>[[-38,fh*2+30,72],[30,fh*1.05,-14]],all:()=>[[-70,95,110],[40,0,-6]],ct:()=>[[70,38,42],[94,0,0]],
- f0:()=>[[28,62,42],[28,0,-16]],f1:()=>[[28,fh+62,42],[28,fh,-16]],f2:()=>[[28,2*fh+62,42],[28,2*fh,-16]]};
-let cur='iso';function view(k){cur=k;maxF=k[0]==='f'?+k[1]:2;const [p,t]=VW[k]();const f=C.aspect<1?Math.min(1.8,.75/C.aspect):1;
+const VW={iso:()=>[[-30,fh+56,92],[52,fh*.55,-14]],all:()=>[[-70,105,125],[58,0,-6]],ct:()=>[[92,38,42],[116,0,0]],
+ f0:()=>[[50,84,56],[50,0,-16]],f1:()=>[[50,fh+84,56],[50,fh,-16]]};
+let cur='iso';function view(k){cur=k;maxF=k[0]==='f'?+k[1]:1;const [p,t]=VW[k]();const f=C.aspect<1?Math.min(1.8,.75/C.aspect):1;
  C.position.set(t[0]+(p[0]-t[0])*f,t[1]+(p[1]-t[1])*f,t[2]+(p[2]-t[2])*f);ctl.target.set(...t);ctl.update()}
 document.querySelectorAll('nav button[data-v]').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button[data-v]').forEach(x=>x.classList.toggle('on',x===b));view(b.dataset.v)});
 const tog=(id,fn)=>{const b=$('#'+id);b.onclick=()=>b.classList.toggle('on',fn())};
