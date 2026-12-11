@@ -1,0 +1,2975 @@
+{
+ "phien_ban": "R03",
+ "ngay": "2026-12-11",
+ "can_cu": "NASA-ST01 Sổ tay quy trình; 14 bản tóm tắt NASA-QT-01…QT-13 (20260821), QT-14 (20260926); DM01",
+ "ghi_chu": "Một file dữ liệu dùng chung cho mô hình 3D và để xây AI agent. Toạ độ [x1,y1,x2,y2] tính bằng m, x = đông, y = bắc. 'co_so': 'vp' = Văn phòng NASA 2 tầng, mỗi tầng 500 m² (25 × 20 m), 'tang' 0/1 = tầng 1/2; 'xuong' = Xưởng sản xuất NASA 5.000 m² (100 × 50 m) ở địa điểm riêng. Kích thước từng cơ sở theo tỷ lệ; khoảng cách giữa hai cơ sở và vị trí đối tác ngoài là minh họa. Mục có 'de_xuat': true là đề xuất của mô hình, chưa có trong quy trình ban hành.",
+ "loai_luong": {
+  "doc": {
+   "ten": "Hồ sơ, biểu mẫu",
+   "mau": "#2563eb"
+  },
+  "approve": {
+   "ten": "Trình duyệt, ký",
+   "mau": "#db2777"
+  },
+  "money": {
+   "ten": "Tiền, thanh toán, tạm ứng",
+   "mau": "#eab308"
+  },
+  "goods": {
+   "ten": "Vật tư, hàng hóa",
+   "mau": "#f97316"
+  },
+  "info": {
+   "ten": "Điều phối, thông tin, báo cáo",
+   "mau": "#10b981"
+  },
+  "alert": {
+   "ten": "Cảnh báo, sự cố, khiếu nại",
+   "mau": "#dc2626"
+  }
+ },
+ "tang": [
+  "Tầng 1",
+  "Tầng 2"
+ ],
+ "phong_ban": [
+  {
+   "id": "XUONG",
+   "ten": "Xưởng sản xuất",
+   "tang": 0,
+   "rect": [
+    60,
+    69,
+    118,
+    102
+   ],
+   "mau": "#b91c1c",
+   "chu_tri": [
+    "QT-06"
+   ],
+   "phoi_hop": [
+    "QT-01",
+    "QT-04",
+    "QT-05",
+    "QT-07",
+    "QT-08",
+    "QT-10"
+   ],
+   "vai_tro": [
+    {
+     "id": "quan_doc",
+     "ten": "Quản đốc",
+     "sl": 1
+    },
+    {
+     "id": "to_truong",
+     "ten": "Tổ trưởng",
+     "sl": 1
+    },
+    {
+     "id": "qc",
+     "ten": "QC",
+     "sl": 1
+    },
+    {
+     "id": "cong_nhan",
+     "ten": "Công nhân",
+     "sl": 3
+    }
+   ],
+   "agent": {
+    "ten": "Agent Sản xuất – QC",
+    "co_skill": [],
+    "nhiem_vu": [
+     "Nhận lệnh sản xuất + bản vẽ đã duyệt, chia việc theo tổ",
+     "Lập phiếu kiểm tra công đoạn BM01 (cắt bẻ, cửa, phun panel, cơ khí)",
+     "Ghi phiếu sản phẩm không phù hợp BM03, theo dõi xử lý",
+     "Tổng hợp báo cáo tiến độ sản xuất tuần BM04 gửi QLDA",
+     "Trả lời xác nhận năng lực xưởng QT01-BM05"
+    ],
+    "dau_vao": [
+     "Lệnh SX, bản vẽ (QT-04)",
+     "Kế hoạch tiến độ QT03-BM01"
+    ],
+    "dau_ra": [
+     "QT06-BM01…BM04",
+     "Phiếu nhập kho thành phẩm"
+    ],
+    "nguoi_duyet": "Quản đốc ký phiếu; QC quyết định đạt/không đạt"
+   },
+   "co_so": "xuong"
+  },
+  {
+   "id": "KHO",
+   "ten": "Kho vật tư – thành phẩm",
+   "tang": 0,
+   "rect": [
+    118,
+    69,
+    160,
+    102
+   ],
+   "mau": "#0e7490",
+   "chu_tri": [
+    "QT-07"
+   ],
+   "phoi_hop": [
+    "QT-05",
+    "QT-06",
+    "QT-08",
+    "QT-09",
+    "QT-10"
+   ],
+   "vai_tro": [
+    {
+     "id": "ql_kho",
+     "ten": "Quản lý kho",
+     "sl": 1
+    },
+    {
+     "id": "thu_kho",
+     "ten": "Thủ kho",
+     "sl": 1
+    },
+    {
+     "id": "kcs",
+     "ten": "KCS",
+     "sl": 1
+    }
+   ],
+   "agent": {
+    "ten": "Agent Kho",
+    "co_skill": [],
+    "nhiem_vu": [
+     "Đối chiếu tồn kho khi nhận đề nghị xuất, báo vật tư cần mua cho Mua hàng trong 6 giờ làm việc",
+     "Lập phiếu nhập/xuất BM01, thẻ kho BM02 theo mã vạch",
+     "Theo dõi vật tư công trình BM05, vật tư thừa xuất trả BM04"
+    ],
+    "dau_vao": [
+     "Dự trù vật tư",
+     "Thông báo giao hàng QT05-BM06",
+     "Chứng từ giao hàng NCC"
+    ],
+    "dau_ra": [
+     "QT07-BM01…BM06",
+     "Danh sách cần mua"
+    ],
+    "nguoi_duyet": "Quản lý kho"
+   },
+   "co_so": "xuong"
+  },
+  {
+   "id": "GIAONHAN",
+   "ten": "Giao nhận – vận chuyển",
+   "tang": 0,
+   "rect": [
+    124,
+    52,
+    160,
+    65
+   ],
+   "mau": "#15803d",
+   "chu_tri": [
+    "QT-08"
+   ],
+   "phoi_hop": [
+    "QT-07",
+    "QT-09"
+   ],
+   "vai_tro": [
+    {
+     "id": "tai_xe",
+     "ten": "Tài xế",
+     "sl": 2
+    }
+   ],
+   "agent": {
+    "ten": "Agent Giao nhận",
+    "co_skill": [],
+    "nhiem_vu": [
+     "Lập biên bản bàn giao BM01 cho từng kiện (Quản đốc → Kho → Tài xế → Thủ kho CT)",
+     "Nhắc kiểm tra niêm phong, ghi sai lệch",
+     "Lịch xe, chuyến hàng trả về"
+    ],
+    "dau_vao": [
+     "Phiếu xuất kho"
+    ],
+    "dau_ra": [
+     "QT08-BM01"
+    ],
+    "nguoi_duyet": "Quản lý kho"
+   },
+   "co_so": "xuong"
+  },
+  {
+   "id": "SANH",
+   "ten": "Sảnh – lễ tân",
+   "tang": 0,
+   "rect": [
+    0,
+    0,
+    5,
+    8.5
+   ],
+   "mau": "#64748b",
+   "chu_tri": [],
+   "phoi_hop": [
+    "QT-01",
+    "QT-11"
+   ],
+   "vai_tro": [
+    {
+     "id": "le_tan",
+     "ten": "Lễ tân",
+     "sl": 1
+    }
+   ],
+   "agent": {
+    "ten": "Gộp vào Agent Kinh doanh (tiếp nhận yêu cầu, khiếu nại)",
+    "co_skill": [],
+    "nhiem_vu": [
+     "Ghi nhận yêu cầu, khiếu nại ban đầu và chuyển Kinh doanh"
+    ],
+    "dau_vao": [],
+    "dau_ra": [],
+    "nguoi_duyet": "—"
+   },
+   "co_so": "vp"
+  },
+  {
+   "id": "BAOHANH",
+   "ten": "Dịch vụ – bảo trì, bảo hành",
+   "tang": 0,
+   "rect": [
+    94,
+    52,
+    110,
+    65
+   ],
+   "mau": "#0d9488",
+   "chu_tri": [
+    "QT-10"
+   ],
+   "phoi_hop": [
+    "QT-03",
+    "QT-05",
+    "QT-11"
+   ],
+   "vai_tro": [
+    {
+     "id": "nv_bh",
+     "ten": "Kỹ thuật viên bảo trì",
+     "sl": 2
+    }
+   ],
+   "agent": {
+    "ten": "Agent Bảo hành – bảo trì",
+    "co_skill": [],
+    "nhiem_vu": [
+     "Nhận phiếu yêu cầu sửa chữa BM01, xác định còn/hết hạn bảo hành 12 tháng",
+     "Lập lịch bảo trì định kỳ BM06, nhắc trước hạn",
+     "Cập nhật phiếu theo dõi BM02, lý lịch thiết bị BM03, sổ bảo hành BM04",
+     "Kế hoạch kiểm định thiết bị áp lực BM05 hằng năm"
+    ],
+    "dau_vao": [
+     "Thông tin bảo hành từ QT-03 bước 8",
+     "Yêu cầu của khách"
+    ],
+    "dau_ra": [
+     "QT10-BM01…BM07",
+     "Đề nghị xuất hóa đơn (ngoài bảo hành)"
+    ],
+    "nguoi_duyet": "Xưởng/Kỹ thuật; ngoài bảo hành thì báo giá theo QT-01 rút gọn"
+   },
+   "co_so": "xuong"
+  },
+  {
+   "id": "QLCT",
+   "ten": "Phòng Quản lý công trình",
+   "tang": 0,
+   "rect": [
+    60,
+    52,
+    76,
+    65
+   ],
+   "mau": "#be185d",
+   "chu_tri": [
+    "QT-09"
+   ],
+   "phoi_hop": [
+    "QT-03",
+    "QT-05",
+    "QT-07",
+    "QT-08",
+    "QT-11"
+   ],
+   "vai_tro": [
+    {
+     "id": "tp_qlct",
+     "ten": "TP Quản lý công trình",
+     "sl": 1
+    },
+    {
+     "id": "nv_qlct",
+     "ten": "Phụ trách công trình",
+     "sl": 2
+    }
+   ],
+   "agent": {
+    "ten": "Agent Công trường",
+    "co_skill": [
+     "sk-qt03-nasa (cây thư mục thi công, hoàn công)"
+    ],
+    "nhiem_vu": [
+     "Lập tiến độ chi tiết BM02 từ tiến độ tổng QT03-BM01",
+     "Nhật ký công trình BM03 từ ảnh, ghi chú hằng ngày; báo cáo tuần",
+     "Soạn biên bản thử bền/kín BM04, nghiệm thu BM05–BM10, đo công suất BM13",
+     "Xác nhận khối lượng vật tư tập kết BM12/BM14, hồ sơ quyết toán BM11",
+     "Gom hồ sơ hoàn công theo danh mục bắt buộc"
+    ],
+    "dau_vao": [
+     "Hồ sơ triển khai từ QT-03",
+     "Bản vẽ, DTVT"
+    ],
+    "dau_ra": [
+     "QT09-BM01…BM14",
+     "Bộ hoàn công"
+    ],
+    "nguoi_duyet": "TP QLCT; nghiệm thu ký cùng CĐT và giám sát"
+   },
+   "co_so": "xuong"
+  },
+  {
+   "id": "TOTHICONG",
+   "ten": "Tổ thi công – thủ kho công trình",
+   "tang": 0,
+   "rect": [
+    76,
+    52,
+    94,
+    65
+   ],
+   "mau": "#9f1239",
+   "chu_tri": [],
+   "phoi_hop": [
+    "QT-07",
+    "QT-08",
+    "QT-09"
+   ],
+   "vai_tro": [
+    {
+     "id": "nhom_truong",
+     "ten": "Nhóm trưởng thi công",
+     "sl": 1
+    },
+    {
+     "id": "thu_kho_ct",
+     "ten": "Thủ kho công trình",
+     "sl": 1
+    },
+    {
+     "id": "tho",
+     "ten": "Thợ lắp đặt",
+     "sl": 2
+    }
+   ],
+   "agent": {
+    "ten": "Dùng chung Agent Công trường (bản điện thoại)",
+    "co_skill": [],
+    "nhiem_vu": [
+     "Gửi ảnh, khối lượng trong ngày",
+     "Phiếu đề nghị cấp vật tư BM03, sổ vật tư công trình BM05"
+    ],
+    "dau_vao": [],
+    "dau_ra": [
+     "QT07-BM03, BM05"
+    ],
+    "nguoi_duyet": "Phụ trách công trình"
+   },
+   "co_so": "xuong"
+  },
+  {
+   "id": "KINHDOANH",
+   "ten": "Phòng Kinh doanh",
+   "tang": 0,
+   "rect": [
+    5,
+    0,
+    14,
+    8.5
+   ],
+   "mau": "#2563eb",
+   "chu_tri": [
+    "QT-01",
+    "QT-02",
+    "QT-11"
+   ],
+   "phoi_hop": [
+    "QT-03",
+    "QT-10",
+    "QT-14"
+   ],
+   "vai_tro": [
+    {
+     "id": "nv_kd",
+     "ten": "Nhân viên kinh doanh",
+     "sl": 3
+    }
+   ],
+   "agent": {
+    "ten": "Agent Kinh doanh",
+    "co_skill": [
+     "sk-qt01-nasa",
+     "sk-baogia",
+     "sk-qt02-nasa",
+     "sk-soan-hopdong-phuluc"
+    ],
+    "nhiem_vu": [
+     "Ghi phiếu tiếp xúc khách hàng BM01, phân loại việc nhỏ (báo giá nhanh) hay dự án lớn",
+     "Soạn báo giá nhanh BM07, hồ sơ chào giá; cập nhật sổ theo dõi khách hàng BM04",
+     "Soạn hợp đồng kinh tế, biên bản làm việc QT02-BM03, sổ theo dõi HĐ QT02-BM01",
+     "Tiếp nhận, phân loại khiếu nại QT11-BM01/BM02, đếm giờ xử lý 24 giờ"
+    ],
+    "dau_vao": [
+     "Yêu cầu khách",
+     "Dự toán tổng hợp QT01-BM06 đã duyệt"
+    ],
+    "dau_ra": [
+     "QT01-BM01, BM04, BM07",
+     "Hợp đồng, QT02-BM01, BM03",
+     "QT11-BM01…BM03"
+    ],
+    "nguoi_duyet": "PGĐ Kinh doanh chốt giá; Giám đốc ký HĐ"
+   },
+   "co_so": "vp"
+  },
+  {
+   "id": "KYTHUAT",
+   "ten": "Phòng Kỹ thuật – Thiết kế",
+   "tang": 0,
+   "rect": [
+    12,
+    11,
+    25,
+    20
+   ],
+   "mau": "#4f46e5",
+   "chu_tri": [
+    "QT-04"
+   ],
+   "phoi_hop": [
+    "QT-01",
+    "QT-03",
+    "QT-06",
+    "QT-09",
+    "QT-10"
+   ],
+   "vai_tro": [
+    {
+     "id": "tpkt",
+     "ten": "Trưởng phòng Kỹ thuật",
+     "sl": 1
+    },
+    {
+     "id": "ppkt",
+     "ten": "Phó phòng Kỹ thuật",
+     "sl": 1
+    },
+    {
+     "id": "nv_tk",
+     "ten": "NV thiết kế (panel, lạnh, cơ khí, điện)",
+     "sl": 3
+    }
+   ],
+   "agent": {
+    "ten": "Agent Kỹ thuật – Dự toán",
+    "co_skill": [
+     "sk-qt01-nasa (CALC, BOQ)",
+     "sk-dutoan-excel",
+     "sk-mohinh-3d-dwg"
+    ],
+    "nhiem_vu": [
+     "Phiếu khảo sát QT01-BM02, tính toán CALC theo nhóm",
+     "Bóc tách dự toán BM03 → bảng tổng hợp BM06 (kiểm chéo 1 lần)",
+     "Kiểm khung tên, ký hiệu bản vẽ QT04-BM02",
+     "Lập dự trù vật tư QT04-BM01, sổ giao nhận hồ sơ BM03",
+     "Dựng mô hình 3D từ DWG"
+    ],
+    "dau_vao": [
+     "Yêu cầu khách, khảo sát",
+     "Hợp đồng đã ký (QT-03)",
+     "Catalogue, giá NCC"
+    ],
+    "dau_ra": [
+     "Bản vẽ chào thầu, bản vẽ chế tạo – lắp đặt",
+     "QT01-BM03, BM06",
+     "QT04-BM01…BM03"
+    ],
+    "nguoi_duyet": "TPKT/PPKT kiểm tra; PGĐ Kinh doanh duyệt cuối"
+   },
+   "co_so": "vp"
+  },
+  {
+   "id": "MUAHANG",
+   "ten": "Phòng Mua hàng",
+   "tang": 0,
+   "rect": [
+    14,
+    0,
+    20,
+    8.5
+   ],
+   "mau": "#ea580c",
+   "chu_tri": [
+    "QT-05"
+   ],
+   "phoi_hop": [
+    "QT-03",
+    "QT-07",
+    "QT-10"
+   ],
+   "vai_tro": [
+    {
+     "id": "nv_mua",
+     "ten": "Phụ trách mua hàng",
+     "sl": 2
+    }
+   ],
+   "agent": {
+    "ten": "Agent Mua hàng",
+    "co_skill": [
+     "sk-qt05-nasa"
+    ],
+    "nhiem_vu": [
+     "Gửi đề nghị báo giá BM02 tới tối thiểu 2 NCC",
+     "So sánh giá – chất lượng – thời gian giao (BM01 sheet SoSanhGia), cảnh báo giá chênh ≥10% so với PM01",
+     "Đánh giá NCC BM04, danh sách NCC BM05 hằng tháng",
+     "Sổ theo dõi mua và giao hàng BM06, báo kho ngày hàng về"
+    ],
+    "dau_vao": [
+     "Dự trù vật tư QT04-BM01",
+     "Đề nghị mua của xưởng, công trình, kho"
+    ],
+    "dau_ra": [
+     "QT05-BM01…BM06",
+     "Đơn đặt hàng"
+    ],
+    "nguoi_duyet": "Giám đốc duyệt mọi đơn hàng (Phụ lục B)"
+   },
+   "co_so": "vp"
+  },
+  {
+   "id": "QLDA",
+   "ten": "Ban Quản lý dự án (điều phối trung tâm)",
+   "tang": 1,
+   "rect": [
+    13,
+    11,
+    25,
+    20
+   ],
+   "mau": "#0a6ebd",
+   "chu_tri": [
+    "QT-03"
+   ],
+   "phoi_hop": [
+    "QT-04",
+    "QT-05",
+    "QT-06",
+    "QT-07",
+    "QT-08",
+    "QT-09",
+    "QT-10",
+    "QT-11",
+    "QT-12"
+   ],
+   "vai_tro": [
+    {
+     "id": "pt_da",
+     "ten": "Phụ trách dự án",
+     "sl": 2
+    }
+   ],
+   "agent": {
+    "ten": "Agent Điều phối dự án",
+    "co_skill": [
+     "sk-qt03-nasa"
+    ],
+    "nhiem_vu": [
+     "Lập kế hoạch tiến độ tổng thể BM01, báo cáo tiến độ BM03 (cảnh báo TRỄ, CHẬM ≤ −15%)",
+     "Nhắc việc các phòng theo mốc QT-04 → QT-09, không làm thay",
+     "Lập phụ lục HĐ BM02 khi phát sinh, đề nghị thanh toán BM05",
+     "Thanh lý HĐ BM04, chuyển thông tin bảo hành sang QT-10"
+    ],
+    "dau_vao": [
+     "HĐ đã ký, bản vẽ chào thầu, dự toán đã duyệt",
+     "Báo cáo tuần của xưởng, công trường"
+    ],
+    "dau_ra": [
+     "QT03-BM01…BM06"
+    ],
+    "nguoi_duyet": "PGĐ phụ trách phân công; Giám đốc duyệt phụ lục"
+   },
+   "co_so": "vp"
+  },
+  {
+   "id": "HOPDA",
+   "ten": "Phòng họp giao ban – dự án",
+   "tang": 0,
+   "rect": [
+    110,
+    52,
+    124,
+    65
+   ],
+   "mau": "#64748b",
+   "chu_tri": [],
+   "phoi_hop": [
+    "QT-03",
+    "QT-09",
+    "QT-14"
+   ],
+   "vai_tro": [],
+   "agent": {
+    "ten": "—",
+    "co_skill": [],
+    "nhiem_vu": [
+     "Biên bản họp giao ban QT14-BM05 (Agent Điều phối ghi)"
+    ],
+    "dau_vao": [],
+    "dau_ra": [],
+    "nguoi_duyet": "—"
+   },
+   "co_so": "xuong"
+  },
+  {
+   "id": "KETOAN",
+   "ten": "Phòng Kế toán – Tài chính",
+   "tang": 0,
+   "rect": [
+    4,
+    11,
+    12,
+    20
+   ],
+   "mau": "#ca8a04",
+   "chu_tri": [
+    "QT-12"
+   ],
+   "phoi_hop": [
+    "QT-02",
+    "QT-03",
+    "QT-05",
+    "QT-07",
+    "QT-10",
+    "QT-14"
+   ],
+   "vai_tro": [
+    {
+     "id": "ktt",
+     "ten": "Kế toán trưởng",
+     "sl": 1
+    },
+    {
+     "id": "kt_tt",
+     "ten": "Kế toán thanh toán",
+     "sl": 1
+    },
+    {
+     "id": "thu_quy",
+     "ten": "Thủ quỹ",
+     "sl": 1
+    },
+    {
+     "id": "kt_kho",
+     "ten": "Kế toán kho",
+     "sl": 1
+    }
+   ],
+   "agent": {
+    "ten": "Agent Kế toán – tạm ứng, công nợ",
+    "co_skill": [],
+    "nhiem_vu": [
+     "Kiểm tra đủ chứng từ giấy đề nghị tạm ứng BM01 (03-TT), tạm ứng cũ chưa giải chi",
+     "Đối chiếu thanh toán tạm ứng (04-TT), sổ theo dõi tạm ứng BM03",
+     "Sổ theo dõi hợp đồng, công nợ theo đề nghị thanh toán QT03-BM05",
+     "Chuẩn bị số liệu quý, BCTC cho QT-14"
+    ],
+    "dau_vao": [
+     "Giấy đề nghị, chứng từ",
+     "HĐ đã ký, đơn hàng NCC"
+    ],
+    "dau_ra": [
+     "QT12-BM01…BM04",
+     "Số liệu quản trị quý"
+    ],
+    "nguoi_duyet": "Giám đốc duyệt mọi khoản tạm ứng; agent không chi tiền"
+   },
+   "co_so": "vp"
+  },
+  {
+   "id": "GIAMDOC",
+   "ten": "Giám đốc",
+   "tang": 1,
+   "rect": [
+    0,
+    0,
+    8,
+    8.5
+   ],
+   "mau": "#1e293b",
+   "chu_tri": [],
+   "phoi_hop": [
+    "QT-02",
+    "QT-03",
+    "QT-05",
+    "QT-11",
+    "QT-12",
+    "QT-13",
+    "QT-14"
+   ],
+   "vai_tro": [
+    {
+     "id": "gd",
+     "ten": "Giám đốc",
+     "sl": 1
+    }
+   ],
+   "agent": {
+    "ten": "Trợ lý phê duyệt (không thay người duyệt)",
+    "co_skill": [],
+    "nhiem_vu": [
+     "Gom hồ sơ chờ duyệt theo Phụ lục B: HĐ, phụ lục, đơn hàng, tạm ứng, ban hành tài liệu",
+     "Tóm tắt rủi ro từng hồ sơ trước khi ký"
+    ],
+    "dau_vao": [
+     "Hồ sơ trình từ các phòng"
+    ],
+    "dau_ra": [
+     "Danh sách chờ duyệt"
+    ],
+    "nguoi_duyet": "Giám đốc"
+   },
+   "co_so": "vp"
+  },
+  {
+   "id": "PGDKD",
+   "ten": "Phó Giám đốc Kinh doanh",
+   "tang": 1,
+   "rect": [
+    8,
+    0,
+    15,
+    8.5
+   ],
+   "mau": "#334155",
+   "chu_tri": [
+    "QT-14"
+   ],
+   "phoi_hop": [
+    "QT-01",
+    "QT-02",
+    "QT-03",
+    "QT-04"
+   ],
+   "vai_tro": [
+    {
+     "id": "pgd",
+     "ten": "PGĐ Kinh doanh",
+     "sl": 1
+    }
+   ],
+   "agent": {
+    "ten": "Agent Phân tích hiệu quả kinh doanh",
+    "co_skill": [
+     "sk-excel",
+     "sk-word"
+    ],
+    "nhiem_vu": [
+     "Nhập BCTC vào bộ phân tích QT14-BM01, kiểm tra khớp (sheet KiemTra)",
+     "Tính chỉ số thanh khoản, đòn bẩy, sinh lời, vòng quay, dòng tiền; phân loại Sự thật/Giả định/Nhận định",
+     "Soạn báo cáo đánh giá BM02, theo dõi hành động hằng tháng"
+    ],
+    "dau_vao": [
+     "BCTC B01–B03, số liệu quý",
+     "Báo cáo tuần BM03/BM04"
+    ],
+    "dau_ra": [
+     "QT14-BM01, BM02"
+    ],
+    "nguoi_duyet": "Giám đốc kết luận tại họp xem xét"
+   },
+   "co_so": "vp"
+  },
+  {
+   "id": "HOPLD",
+   "ten": "Phòng họp xem xét lãnh đạo",
+   "tang": 1,
+   "rect": [
+    4,
+    11,
+    13,
+    20
+   ],
+   "mau": "#475569",
+   "chu_tri": [],
+   "phoi_hop": [
+    "QT-14"
+   ],
+   "vai_tro": [],
+   "agent": {
+    "ten": "—",
+    "co_skill": [],
+    "nhiem_vu": [
+     "Biên bản họp NASA-BBH, QT14-BM05"
+    ],
+    "dau_vao": [],
+    "dau_ra": [],
+    "nguoi_duyet": "Giám đốc chủ trì"
+   },
+   "co_so": "vp"
+  },
+  {
+   "id": "ISO",
+   "ten": "Kiểm soát tài liệu – lưu trữ",
+   "tang": 0,
+   "rect": [
+    20,
+    0,
+    25,
+    8.5
+   ],
+   "mau": "#0f766e",
+   "chu_tri": [
+    "QT-13"
+   ],
+   "phoi_hop": [
+    "QT-03",
+    "QT-14"
+   ],
+   "vai_tro": [
+    {
+     "id": "nv_iso",
+     "ten": "Thư ký ISO",
+     "sl": 1
+    }
+   ],
+   "agent": {
+    "ten": "Agent Kiểm soát tài liệu",
+    "co_skill": [
+     "sk-qt01-nasa (quy tắc tên file, thư mục)",
+     "sk-word",
+     "sk-excel"
+    ],
+    "nhiem_vu": [
+     "Kiểm tên file [Mã]_[TênNgắn]_[YYYYMMDD], vị trí lưu tập trung",
+     "Tăng phiên bản, ghi lịch sử hiệu chỉnh, cập nhật DM01",
+     "Đánh dấu tài liệu hết hiệu lực, chuyển bản cũ vào thùng rác Drive"
+    ],
+    "dau_vao": [
+     "Tài liệu mới/sửa của các phòng"
+    ],
+    "dau_ra": [
+     "DM01, tài liệu ban hành"
+    ],
+    "nguoi_duyet": "Giám đốc duyệt ban hành"
+   },
+   "co_so": "vp"
+  },
+  {
+   "id": "AIHUB",
+   "ten": "Trung tâm điều phối AI agent (đề xuất)",
+   "tang": 1,
+   "rect": [
+    15,
+    0,
+    25,
+    8.5
+   ],
+   "mau": "#7c3aed",
+   "de_xuat": true,
+   "chu_tri": [],
+   "phoi_hop": [],
+   "vai_tro": [
+    {
+     "id": "ai",
+     "ten": "AI agent",
+     "sl": 4
+    }
+   ],
+   "agent": {
+    "ten": "Agent điều phối chung (đề xuất)",
+    "co_skill": [],
+    "nhiem_vu": [
+     "Chuyển việc giữa các agent phòng ban theo bảng luồng của file này",
+     "Giữ một nguồn dữ liệu dự án chung (mã VD, số HĐ, tiến độ)",
+     "Không tự duyệt: mọi bước có người duyệt đều dừng chờ người"
+    ],
+    "dau_vao": [
+     "Sự kiện từ các agent"
+    ],
+    "dau_ra": [
+     "Nhắc việc, nhật ký"
+    ],
+    "nguoi_duyet": "PGĐ Kinh doanh"
+   },
+   "co_so": "vp"
+  },
+  {
+   "id": "KHACHHANG",
+   "ten": "Khách hàng / Chủ đầu tư",
+   "tang": 0,
+   "ngoai": true,
+   "rect": [
+    -44,
+    14,
+    -26,
+    28
+   ],
+   "mau": "#0891b2",
+   "cua": [
+    -26,
+    21
+   ],
+   "duong": [
+    [
+     -16,
+     21
+    ],
+    [
+     -16,
+     -6
+    ],
+    [
+     -6,
+     -6
+    ]
+   ],
+   "vai_tro": [
+    {
+     "id": "kh",
+     "ten": "Khách hàng",
+     "sl": 1
+    },
+    {
+     "id": "gs",
+     "ten": "Giám sát CĐT",
+     "sl": 1
+    }
+   ],
+   "chu_tri": [],
+   "phoi_hop": [
+    "QT-01",
+    "QT-02",
+    "QT-09",
+    "QT-10",
+    "QT-11"
+   ]
+  },
+  {
+   "id": "NCC",
+   "ten": "Nhà cung cấp",
+   "tang": 0,
+   "ngoai": true,
+   "rect": [
+    -44,
+    -34,
+    -26,
+    -18
+   ],
+   "mau": "#a16207",
+   "cua": [
+    -26,
+    -26
+   ],
+   "duong": [
+    [
+     -16,
+     -26
+    ],
+    [
+     -16,
+     -6
+    ],
+    [
+     -6,
+     -6
+    ]
+   ],
+   "vai_tro": [
+    {
+     "id": "ncc",
+     "ten": "Nhà cung cấp",
+     "sl": 2
+    }
+   ],
+   "chu_tri": [],
+   "phoi_hop": [
+    "QT-04",
+    "QT-05",
+    "QT-07"
+   ]
+  },
+  {
+   "id": "CONGTRUONG",
+   "ten": "Công trường (kho lạnh đang lắp)",
+   "tang": 0,
+   "ngoai": true,
+   "rect": [
+    184,
+    -24,
+    218,
+    10
+   ],
+   "mau": "#78716c",
+   "cua": [
+    184,
+    -6
+   ],
+   "duong": [
+    [
+     176,
+     -6
+    ],
+    [
+     50,
+     -6
+    ],
+    [
+     -6,
+     -6
+    ]
+   ],
+   "vai_tro": [
+    {
+     "id": "ct",
+     "ten": "Tổ thi công tại công trường",
+     "sl": 3
+    }
+   ],
+   "chu_tri": [],
+   "phoi_hop": [
+    "QT-07",
+    "QT-08",
+    "QT-09"
+   ]
+  },
+  {
+   "id": "THAUPHU",
+   "ten": "Thầu phụ",
+   "tang": 0,
+   "ngoai": true,
+   "rect": [
+    184,
+    22,
+    198,
+    34
+   ],
+   "mau": "#57534e",
+   "cua": [
+    191,
+    22
+   ],
+   "duong": [
+    [
+     191,
+     16
+    ],
+    [
+     176,
+     16
+    ],
+    [
+     176,
+     -6
+    ],
+    [
+     50,
+     -6
+    ],
+    [
+     -6,
+     -6
+    ]
+   ],
+   "vai_tro": [
+    {
+     "id": "tp",
+     "ten": "Thầu phụ",
+     "sl": 1
+    }
+   ],
+   "chu_tri": [],
+   "phoi_hop": [
+    "QT-09"
+   ]
+  },
+  {
+   "id": "KIEMDINH",
+   "ten": "Cơ quan kiểm định",
+   "tang": 0,
+   "ngoai": true,
+   "rect": [
+    204,
+    22,
+    218,
+    34
+   ],
+   "mau": "#44403c",
+   "cua": [
+    211,
+    22
+   ],
+   "duong": [
+    [
+     211,
+     16
+    ],
+    [
+     176,
+     16
+    ],
+    [
+     176,
+     -6
+    ],
+    [
+     50,
+     -6
+    ],
+    [
+     -6,
+     -6
+    ]
+   ],
+   "vai_tro": [
+    {
+     "id": "kd",
+     "ten": "Kiểm định viên",
+     "sl": 1
+    }
+   ],
+   "chu_tri": [],
+   "phoi_hop": [
+    "QT-09",
+    "QT-10"
+   ]
+  }
+ ],
+ "quy_trinh": [
+  {
+   "ma": "QT-01",
+   "ten": "Tiếp nhận yêu cầu, khảo sát, thiết kế & báo giá/đấu thầu",
+   "chu_tri": "KINHDOANH",
+   "buoc": [
+    {
+     "b": 1,
+     "nd": "Tiếp nhận yêu cầu khách hàng",
+     "tn": [
+      "KINHDOANH"
+     ],
+     "bm": "QT01-BM01"
+    },
+    {
+     "b": 2,
+     "nd": "Đánh giá sơ bộ: việc nhỏ → bước 10; dự án lớn → bước 3",
+     "tn": [
+      "KINHDOANH"
+     ],
+     "bm": ""
+    },
+    {
+     "b": 3,
+     "nd": "Khảo sát hiện trường",
+     "tn": [
+      "KYTHUAT"
+     ],
+     "bm": "QT01-BM02"
+    },
+    {
+     "b": 4,
+     "nd": "Chọn nhánh mua ngoài hay tự chế; tự chế thì xác nhận năng lực xưởng",
+     "tn": [
+      "KYTHUAT",
+      "XUONG"
+     ],
+     "bm": "QT01-BM05"
+    },
+    {
+     "b": 5,
+     "nd": "Chốt giải pháp kỹ thuật",
+     "tn": [
+      "PGDKD",
+      "KYTHUAT"
+     ],
+     "bm": ""
+    },
+    {
+     "b": 6,
+     "nd": "Thiết kế, vẽ bản vẽ chào thầu",
+     "tn": [
+      "KYTHUAT"
+     ],
+     "bm": ""
+    },
+    {
+     "b": 7,
+     "nd": "Bốc tách dự toán (lạnh CN, HVAC, panel)",
+     "tn": [
+      "KYTHUAT"
+     ],
+     "bm": "QT01-BM03"
+    },
+    {
+     "b": 8,
+     "nd": "Tổng hợp dự toán, kiểm chéo một lần",
+     "tn": [
+      "KYTHUAT"
+     ],
+     "bm": "QT01-BM06"
+    },
+    {
+     "b": 9,
+     "nd": "Áp giá bán, chọn luồng báo giá nhanh hay hồ sơ đầy đủ",
+     "tn": [
+      "KINHDOANH",
+      "PGDKD"
+     ],
+     "bm": ""
+    },
+    {
+     "b": 10,
+     "nd": "Lập và phát hành báo giá / hồ sơ",
+     "tn": [
+      "KINHDOANH"
+     ],
+     "bm": "QT01-BM07"
+    },
+    {
+     "b": 11,
+     "nd": "Theo dõi phản hồi; khách đồng ý → QT-02",
+     "tn": [
+      "KINHDOANH"
+     ],
+     "bm": "QT01-BM04"
+    }
+   ]
+  },
+  {
+   "ma": "QT-02",
+   "ten": "Đàm phán & ký kết hợp đồng",
+   "chu_tri": "KINHDOANH",
+   "buoc": [
+    {
+     "b": 1,
+     "nd": "Soạn hợp đồng kèm bản vẽ, dự toán đã thống nhất",
+     "tn": [
+      "KINHDOANH"
+     ],
+     "bm": "Mẫu HĐ kinh tế"
+    },
+    {
+     "b": 2,
+     "nd": "Trình PGĐ xem xét, Giám đốc duyệt/ký",
+     "tn": [
+      "PGDKD",
+      "GIAMDOC"
+     ],
+     "bm": "QT02-BM03"
+    },
+    {
+     "b": 3,
+     "nd": "Chuyển khách ký (bán hàng đơn giản dùng phiếu yêu cầu)",
+     "tn": [
+      "KINHDOANH"
+     ],
+     "bm": ""
+    },
+    {
+     "b": 4,
+     "nd": "Kế toán sao y, chuyển bộ phận triển khai theo QT-03",
+     "tn": [
+      "KETOAN"
+     ],
+     "bm": "QT02-BM01"
+    }
+   ]
+  },
+  {
+   "ma": "QT-03",
+   "ten": "Triển khai hợp đồng (điều phối trung tâm)",
+   "chu_tri": "QLDA",
+   "buoc": [
+    {
+     "b": 1,
+     "nd": "Tiếp nhận HĐ đã ký, bản vẽ chào thầu, dự toán đã duyệt",
+     "tn": [
+      "QLDA"
+     ],
+     "bm": "Hồ sơ HĐ"
+    },
+    {
+     "b": 2,
+     "nd": "Phân công phụ trách dự án; công trình lớn lập Ban QLDA",
+     "tn": [
+      "PGDKD"
+     ],
+     "bm": "QT03-BM06"
+    },
+    {
+     "b": 3,
+     "nd": "Kế hoạch tiến độ tổng thể",
+     "tn": [
+      "QLDA"
+     ],
+     "bm": "QT03-BM01"
+    },
+    {
+     "b": 4,
+     "nd": "Điều phối QT-04, 05, 06, 07/08, 09 (không làm thay)",
+     "tn": [
+      "QLDA"
+     ],
+     "bm": "QT03-BM03"
+    },
+    {
+     "b": 5,
+     "nd": "Phát sinh: lập phụ lục, trình Giám đốc",
+     "tn": [
+      "QLDA",
+      "KINHDOANH",
+      "GIAMDOC"
+     ],
+     "bm": "QT03-BM02"
+    },
+    {
+     "b": 6,
+     "nd": "Theo dõi công nợ, tạm ứng (QT-12)",
+     "tn": [
+      "QLDA",
+      "KETOAN"
+     ],
+     "bm": "QT03-BM05"
+    },
+    {
+     "b": 7,
+     "nd": "Tổng hợp hoàn công, nghiệm thu bàn giao",
+     "tn": [
+      "QLDA",
+      "KYTHUAT"
+     ],
+     "bm": "Hồ sơ hoàn công"
+    },
+    {
+     "b": 8,
+     "nd": "Thanh lý HĐ, lưu hồ sơ, chuyển bảo hành sang QT-10",
+     "tn": [
+      "QLDA",
+      "KETOAN"
+     ],
+     "bm": "QT03-BM04"
+    }
+   ]
+  },
+  {
+   "ma": "QT-04",
+   "ten": "Thiết kế sản xuất / thi công chi tiết",
+   "chu_tri": "KYTHUAT",
+   "buoc": [
+    {
+     "b": 1,
+     "nd": "TPKT nhận yêu cầu, phân công theo mảng panel, lạnh, cơ khí, điện",
+     "tn": [
+      "KYTHUAT"
+     ],
+     "bm": "Lệnh SX/Phiếu yêu cầu"
+    },
+    {
+     "b": 2,
+     "nd": "Thu thập dữ liệu: HĐ, khảo sát, catalogue, NCC",
+     "tn": [
+      "KYTHUAT"
+     ],
+     "bm": ""
+    },
+    {
+     "b": 3,
+     "nd": "Thiết kế bản vẽ chế tạo, lắp đặt theo khung tên",
+     "tn": [
+      "KYTHUAT"
+     ],
+     "bm": "QT04-BM02"
+    },
+    {
+     "b": 4,
+     "nd": "TPKT/PPKT kiểm tra; PGĐKD duyệt cuối",
+     "tn": [
+      "KYTHUAT",
+      "PGDKD"
+     ],
+     "bm": ""
+    },
+    {
+     "b": 5,
+     "nd": "Lập dự trù vật tư; kiểm tra, duyệt",
+     "tn": [
+      "KYTHUAT",
+      "PGDKD"
+     ],
+     "bm": "QT04-BM01"
+    },
+    {
+     "b": 6,
+     "nd": "Bàn giao bản vẽ + DTVT cho mua hàng, xưởng",
+     "tn": [
+      "KYTHUAT"
+     ],
+     "bm": "QT04-BM03"
+    }
+   ]
+  },
+  {
+   "ma": "QT-05",
+   "ten": "Mua hàng vật tư",
+   "chu_tri": "MUAHANG",
+   "buoc": [
+    {
+     "b": 1,
+     "nd": "Nhận DTVT hoặc đề nghị mua vật tư sửa chữa",
+     "tn": [
+      "MUAHANG"
+     ],
+     "bm": "QT05-BM01"
+    },
+    {
+     "b": 2,
+     "nd": "Hỏi giá ≥2 NCC, so sánh giá – chất lượng – thời gian",
+     "tn": [
+      "MUAHANG"
+     ],
+     "bm": "QT05-BM02, BM01, BM04"
+    },
+    {
+     "b": 3,
+     "nd": "Giám đốc duyệt mua",
+     "tn": [
+      "GIAMDOC"
+     ],
+     "bm": "Phụ lục B"
+    },
+    {
+     "b": 4,
+     "nd": "Đặt hàng; báo Kế toán ưu tiên thanh toán",
+     "tn": [
+      "MUAHANG"
+     ],
+     "bm": "Đơn đặt hàng"
+    },
+    {
+     "b": 5,
+     "nd": "Báo kho thời gian, số lượng hàng về",
+     "tn": [
+      "MUAHANG"
+     ],
+     "bm": "QT05-BM06"
+    },
+    {
+     "b": 6,
+     "nd": "Lưu hồ sơ, cập nhật danh sách NCC hằng tháng",
+     "tn": [
+      "MUAHANG"
+     ],
+     "bm": "QT05-BM05"
+    }
+   ]
+  },
+  {
+   "ma": "QT-06",
+   "ten": "Triển khai & kiểm soát sản xuất tại xưởng",
+   "chu_tri": "XUONG",
+   "buoc": [
+    {
+     "b": 1,
+     "nd": "Nhận lệnh sản xuất, bản vẽ đã duyệt",
+     "tn": [
+      "XUONG"
+     ],
+     "bm": "Lệnh SX"
+    },
+    {
+     "b": 2,
+     "nd": "Phân công tổ sản xuất",
+     "tn": [
+      "XUONG"
+     ],
+     "bm": ""
+    },
+    {
+     "b": 3,
+     "nd": "QC kiểm tra từng công đoạn",
+     "tn": [
+      "XUONG"
+     ],
+     "bm": "QT06-BM01"
+    },
+    {
+     "b": 4,
+     "nd": "Sản phẩm không phù hợp: lập phiếu, xử lý",
+     "tn": [
+      "XUONG"
+     ],
+     "bm": "QT06-BM03"
+    },
+    {
+     "b": 5,
+     "nd": "Nghiệm thu thành phẩm, dán tem, nhập kho",
+     "tn": [
+      "XUONG",
+      "KHO"
+     ],
+     "bm": "QT06-BM02, PNK"
+    },
+    {
+     "b": 6,
+     "nd": "Báo cáo tiến độ sản xuất ngày/tuần",
+     "tn": [
+      "XUONG"
+     ],
+     "bm": "QT06-BM04"
+    }
+   ]
+  },
+  {
+   "ma": "QT-07",
+   "ten": "Nhập – xuất kho & cấp phát vật tư",
+   "chu_tri": "KHO",
+   "buoc": [
+    {
+     "b": 1,
+     "nd": "Nhập kho: nhận hàng + chứng từ, KCS kiểm tra",
+     "tn": [
+      "KHO"
+     ],
+     "bm": "PNK"
+    },
+    {
+     "b": 2,
+     "nd": "Dán mã vạch, thẻ kho; kế toán kho lập PNK 3 liên",
+     "tn": [
+      "KHO",
+      "KETOAN"
+     ],
+     "bm": "QT07-BM01, BM02"
+    },
+    {
+     "b": 3,
+     "nd": "Nhận đề nghị xuất",
+     "tn": [
+      "KHO"
+     ],
+     "bm": "DTVT, phiếu yêu cầu"
+    },
+    {
+     "b": 4,
+     "nd": "Kiểm tồn, báo cần mua trong 6 giờ làm việc",
+     "tn": [
+      "KHO"
+     ],
+     "bm": ""
+    },
+    {
+     "b": 5,
+     "nd": "Soạn hàng, quét mã, phiếu xuất, đóng kiện → QT-08",
+     "tn": [
+      "KHO",
+      "KETOAN"
+     ],
+     "bm": "Phiếu xuất kho"
+    },
+    {
+     "b": 6,
+     "nd": "Cấp phát tại công trình theo phiếu đề nghị",
+     "tn": [
+      "TOTHICONG"
+     ],
+     "bm": "QT07-BM03, BM05, BM06"
+    },
+    {
+     "b": 7,
+     "nd": "Kết thúc công trình: kiểm kê, trả vật tư thừa",
+     "tn": [
+      "TOTHICONG"
+     ],
+     "bm": "QT07-BM04"
+    }
+   ]
+  },
+  {
+   "ma": "QT-08",
+   "ten": "Giao nhận, đóng gói, vận chuyển",
+   "chu_tri": "GIAONHAN",
+   "buoc": [
+    {
+     "b": 1,
+     "nd": "Đóng gói, đóng đai, ghi chủng loại/số lượng",
+     "tn": [
+      "XUONG",
+      "KHO"
+     ],
+     "bm": ""
+    },
+    {
+     "b": 2,
+     "nd": "Chất hàng lên xe đúng nguyên tắc",
+     "tn": [
+      "KHO"
+     ],
+     "bm": ""
+    },
+    {
+     "b": 3,
+     "nd": "Bàn giao Quản đốc → Quản lý kho, mỗi kiện một biên bản",
+     "tn": [
+      "XUONG",
+      "KHO"
+     ],
+     "bm": "QT08-BM01"
+    },
+    {
+     "b": 4,
+     "nd": "Bàn giao Kho → Tài xế: kiểm đếm, niêm phong",
+     "tn": [
+      "KHO",
+      "GIAONHAN"
+     ],
+     "bm": "Phiếu xuất kho"
+    },
+    {
+     "b": 5,
+     "nd": "Bàn giao Tài xế → Thủ kho công trình, kiểm niêm phong",
+     "tn": [
+      "GIAONHAN",
+      "TOTHICONG"
+     ],
+     "bm": "Biên bản sai lệch"
+    },
+    {
+     "b": 6,
+     "nd": "Chiều trả hàng về xưởng làm tương tự",
+     "tn": [
+      "TOTHICONG",
+      "GIAONHAN",
+      "KHO"
+     ],
+     "bm": ""
+    }
+   ]
+  },
+  {
+   "ma": "QT-09",
+   "ten": "Thi công lắp đặt & nghiệm thu",
+   "chu_tri": "QLCT",
+   "buoc": [
+    {
+     "b": 1,
+     "nd": "Nhận hồ sơ triển khai từ QT-03",
+     "tn": [
+      "QLCT"
+     ],
+     "bm": "HĐ, bản vẽ"
+    },
+    {
+     "b": 2,
+     "nd": "Khảo sát, họp với CĐT, tiến độ chi tiết, chọn thầu phụ",
+     "tn": [
+      "QLCT"
+     ],
+     "bm": "QT09-BM01, BM02"
+    },
+    {
+     "b": 3,
+     "nd": "Phân công phụ trách, nhóm trưởng, thủ kho CT, bảo vệ",
+     "tn": [
+      "QLCT"
+     ],
+     "bm": "Lệnh điều động"
+    },
+    {
+     "b": 4,
+     "nd": "Giám sát kỹ thuật, an toàn; nhật ký; báo cáo tuần",
+     "tn": [
+      "QLCT",
+      "TOTHICONG"
+     ],
+     "bm": "QT09-BM03, BM12, BM14"
+    },
+    {
+     "b": 5,
+     "nd": "Thử kín, thử bền, hút chân không; kiểm định",
+     "tn": [
+      "QLCT"
+     ],
+     "bm": "QT09-BM04"
+    },
+    {
+     "b": 6,
+     "nd": "Chạy thử không tải, có tải; tổ vận hành",
+     "tn": [
+      "QLCT",
+      "KYTHUAT"
+     ],
+     "bm": "QT09-BM08, BM09, BM10, BM13"
+    },
+    {
+     "b": 7,
+     "nd": "Nghiệm thu khối lượng, bàn giao với CĐT",
+     "tn": [
+      "QLCT",
+      "KYTHUAT"
+     ],
+     "bm": "QT09-BM05, BM06, BM07, BM11"
+    },
+    {
+     "b": 8,
+     "nd": "Lưu hoàn công, kiểm định; bảo hành 12 tháng",
+     "tn": [
+      "KYTHUAT",
+      "QLCT"
+     ],
+     "bm": "Hồ sơ hoàn công"
+    }
+   ]
+  },
+  {
+   "ma": "QT-10",
+   "ten": "Bảo trì – bảo hành sau bàn giao",
+   "chu_tri": "BAOHANH",
+   "buoc": [
+    {
+     "b": 1,
+     "nd": "Nhận yêu cầu sửa chữa hoặc theo lịch bảo trì",
+     "tn": [
+      "KINHDOANH",
+      "BAOHANH"
+     ],
+     "bm": "QT10-BM01, BM06"
+    },
+    {
+     "b": 2,
+     "nd": "Trong bảo hành 12 tháng hay ngoài (báo giá QT-01 rút gọn)",
+     "tn": [
+      "BAOHANH",
+      "KINHDOANH"
+     ],
+     "bm": ""
+    },
+    {
+     "b": 3,
+     "nd": "Khảo sát tình trạng, kế hoạch sửa chữa",
+     "tn": [
+      "BAOHANH"
+     ],
+     "bm": ""
+    },
+    {
+     "b": 4,
+     "nd": "Chuẩn bị vật tư (QT-05), cử người",
+     "tn": [
+      "BAOHANH"
+     ],
+     "bm": "Dự trù vật tư"
+    },
+    {
+     "b": 5,
+     "nd": "Bảo trì/sửa chữa; phiếu theo dõi, lý lịch thiết bị",
+     "tn": [
+      "BAOHANH"
+     ],
+     "bm": "QT10-BM02, BM03"
+    },
+    {
+     "b": 6,
+     "nd": "Nghiệm thu, khách ký xác nhận dịch vụ",
+     "tn": [
+      "BAOHANH"
+     ],
+     "bm": "Giấy xác nhận dịch vụ"
+    },
+    {
+     "b": 7,
+     "nd": "Cập nhật sổ bảo hành; ngoài bảo hành chuyển xuất hóa đơn",
+     "tn": [
+      "KINHDOANH",
+      "KETOAN"
+     ],
+     "bm": "QT10-BM04"
+    },
+    {
+     "b": 8,
+     "nd": "Rà danh mục thiết bị, kế hoạch kiểm định hằng năm",
+     "tn": [
+      "BAOHANH"
+     ],
+     "bm": "QT10-BM05, BM07"
+    }
+   ]
+  },
+  {
+   "ma": "QT-11",
+   "ten": "Giải quyết khiếu nại khách hàng",
+   "chu_tri": "KINHDOANH",
+   "buoc": [
+    {
+     "b": 1,
+     "nd": "Tiếp nhận khiếu nại, ghi sổ",
+     "tn": [
+      "KINHDOANH"
+     ],
+     "bm": "QT11-BM01"
+    },
+    {
+     "b": 2,
+     "nd": "Phân loại nhẹ/nặng; nặng lập phiếu chuyển bộ phận",
+     "tn": [
+      "KINHDOANH"
+     ],
+     "bm": "QT11-BM02"
+    },
+    {
+     "b": 3,
+     "nd": "Phân tích nguyên nhân; vượt thẩm quyền trình BGĐ",
+     "tn": [
+      "QLCT",
+      "GIAMDOC"
+     ],
+     "bm": ""
+    },
+    {
+     "b": 4,
+     "nd": "Giải quyết cho khách trong 24 giờ kể từ khi duyệt",
+     "tn": [
+      "QLCT"
+     ],
+     "bm": ""
+    },
+    {
+     "b": 5,
+     "nd": "Đánh giá kết quả; khách chưa chấp nhận thì xử lý tiếp",
+     "tn": [
+      "GIAMDOC"
+     ],
+     "bm": ""
+    },
+    {
+     "b": 6,
+     "nd": "Thống kê định kỳ, lưu hồ sơ",
+     "tn": [
+      "QLDA",
+      "KINHDOANH"
+     ],
+     "bm": "QT11-BM03"
+    }
+   ]
+  },
+  {
+   "ma": "QT-12",
+   "ten": "Tạm ứng & thanh toán tạm ứng",
+   "chu_tri": "KETOAN",
+   "buoc": [
+    {
+     "b": 1,
+     "nd": "Gửi giấy đề nghị tạm ứng kèm chứng từ",
+     "tn": [
+      "QLCT"
+     ],
+     "bm": "QT12-BM01 (03-TT)"
+    },
+    {
+     "b": 2,
+     "nd": "Kế toán kiểm tra chứng từ, tạm ứng cũ",
+     "tn": [
+      "KETOAN"
+     ],
+     "bm": ""
+    },
+    {
+     "b": 3,
+     "nd": "Giám đốc duyệt mọi khoản tạm ứng",
+     "tn": [
+      "GIAMDOC"
+     ],
+     "bm": "Phụ lục B"
+    },
+    {
+     "b": 4,
+     "nd": "Thủ quỹ chi tiền, cập nhật sổ quỹ, sổ tạm ứng",
+     "tn": [
+      "KETOAN"
+     ],
+     "bm": "Phiếu chi"
+    },
+    {
+     "b": 5,
+     "nd": "Người tạm ứng lập giấy thanh toán kèm chứng từ",
+     "tn": [
+      "QLCT"
+     ],
+     "bm": "QT12-BM01 (04-TT)"
+    },
+    {
+     "b": 6,
+     "nd": "Kế toán đối chiếu; KTT/GĐ duyệt",
+     "tn": [
+      "KETOAN",
+      "GIAMDOC"
+     ],
+     "bm": ""
+    },
+    {
+     "b": 7,
+     "nd": "Thu/chi chênh lệch, cập nhật sổ",
+     "tn": [
+      "KETOAN"
+     ],
+     "bm": "QT12-BM03"
+    }
+   ]
+  },
+  {
+   "ma": "QT-13",
+   "ten": "Kiểm soát tài liệu",
+   "chu_tri": "ISO",
+   "buoc": [
+    {
+     "b": 1,
+     "nd": "Đặt tên [Mã]_[TênNgắn]_[YYYYMMDD]",
+     "tn": [
+      "ISO"
+     ],
+     "bm": ""
+    },
+    {
+     "b": 2,
+     "nd": "Lưu tập trung theo cấu trúc dự án",
+     "tn": [
+      "ISO"
+     ],
+     "bm": ""
+    },
+    {
+     "b": 3,
+     "nd": "Sửa: ghi đè đúng tên, tăng phiên bản, ghi lịch sử",
+     "tn": [
+      "ISO"
+     ],
+     "bm": "Lịch sử hiệu chỉnh"
+    },
+    {
+     "b": 4,
+     "nd": "Giám đốc duyệt ban hành",
+     "tn": [
+      "GIAMDOC"
+     ],
+     "bm": ""
+    },
+    {
+     "b": 5,
+     "nd": "Thu hồi/đánh dấu tài liệu hết hiệu lực",
+     "tn": [
+      "ISO"
+     ],
+     "bm": ""
+    }
+   ]
+  },
+  {
+   "ma": "QT-14",
+   "ten": "Xem xét của lãnh đạo & đánh giá hiệu quả kinh doanh",
+   "chu_tri": "PGDKD",
+   "buoc": [
+    {
+     "b": 1,
+     "nd": "Thu thập BCTC năm, số liệu quý; chốt với Kế toán",
+     "tn": [
+      "KETOAN"
+     ],
+     "bm": "BCTC"
+    },
+    {
+     "b": 2,
+     "nd": "Nhập bộ phân tích, kiểm tra khớp",
+     "tn": [
+      "PGDKD",
+      "KETOAN"
+     ],
+     "bm": "QT14-BM01"
+    },
+    {
+     "b": 3,
+     "nd": "Phân tích chỉ số, soát xét bất thường",
+     "tn": [
+      "PGDKD"
+     ],
+     "bm": "QT14-BM01"
+    },
+    {
+     "b": 4,
+     "nd": "Báo cáo đánh giá hiệu quả kinh doanh",
+     "tn": [
+      "PGDKD"
+     ],
+     "bm": "QT14-BM02"
+    },
+    {
+     "b": 5,
+     "nd": "Họp xem xét của lãnh đạo, biên bản",
+     "tn": [
+      "GIAMDOC"
+     ],
+     "bm": "QT14-BM05"
+    },
+    {
+     "b": 6,
+     "nd": "Theo dõi hành động hằng tháng, dòng tiền 12 tháng",
+     "tn": [
+      "PGDKD"
+     ],
+     "bm": "QT14-BM03, BM04"
+    },
+    {
+     "b": 7,
+     "nd": "Lưu hồ sơ theo QT-13",
+     "tn": [
+      "PGDKD"
+     ],
+     "bm": ""
+    }
+   ]
+  }
+ ],
+ "luong": [
+  {
+   "qt": "QT-01",
+   "b": 1,
+   "tu": "KHACHHANG",
+   "den": "KINHDOANH",
+   "loai": "alert",
+   "bm": "Yêu cầu",
+   "nd": "Khách hàng gửi yêu cầu kho lạnh/cấp đông"
+  },
+  {
+   "qt": "QT-01",
+   "b": 1,
+   "tu": "KINHDOANH",
+   "den": "KINHDOANH",
+   "loai": "doc",
+   "bm": "QT01-BM01",
+   "nd": "Ghi phiếu tiếp xúc khách hàng"
+  },
+  {
+   "qt": "QT-01",
+   "b": 2,
+   "tu": "KINHDOANH",
+   "den": "KYTHUAT",
+   "loai": "info",
+   "bm": "Dự án lớn",
+   "nd": "Đánh giá sơ bộ: dự án lớn, chuyển Kỹ thuật khảo sát"
+  },
+  {
+   "qt": "QT-01",
+   "b": 3,
+   "tu": "KYTHUAT",
+   "den": "KHACHHANG",
+   "loai": "doc",
+   "bm": "QT01-BM02",
+   "nd": "Kỹ thuật khảo sát hiện trường",
+   "ai": "nv_tk"
+  },
+  {
+   "qt": "QT-01",
+   "b": 4,
+   "tu": "KYTHUAT",
+   "den": "XUONG",
+   "loai": "doc",
+   "bm": "QT01-BM05",
+   "nd": "Nhánh tự chế: xác nhận năng lực xưởng",
+   "ai": "tpkt"
+  },
+  {
+   "qt": "QT-01",
+   "b": 4,
+   "tu": "XUONG",
+   "den": "KYTHUAT",
+   "loai": "info",
+   "bm": "BM05 đã xác nhận",
+   "nd": "Xưởng xác nhận làm được",
+   "ai": "quan_doc"
+  },
+  {
+   "qt": "QT-01",
+   "b": 5,
+   "tu": "KYTHUAT",
+   "den": "PGDKD",
+   "loai": "approve",
+   "bm": "Giải pháp KT",
+   "nd": "Trình chốt giải pháp kỹ thuật",
+   "ai": "tpkt"
+  },
+  {
+   "qt": "QT-01",
+   "b": 6,
+   "tu": "KYTHUAT",
+   "den": "KYTHUAT",
+   "loai": "doc",
+   "bm": "Bản vẽ chào thầu",
+   "nd": "Thiết kế bản vẽ chào thầu",
+   "ai": "nv_tk"
+  },
+  {
+   "qt": "QT-01",
+   "b": 7,
+   "tu": "KYTHUAT",
+   "den": "KYTHUAT",
+   "loai": "doc",
+   "bm": "QT01-BM03",
+   "nd": "Bốc tách dự toán lạnh CN, HVAC, panel",
+   "ai": "nv_tk"
+  },
+  {
+   "qt": "QT-01",
+   "b": 8,
+   "tu": "KYTHUAT",
+   "den": "PGDKD",
+   "loai": "approve",
+   "bm": "QT01-BM06",
+   "nd": "Tổng hợp dự toán, trình duyệt",
+   "ai": "ppkt"
+  },
+  {
+   "qt": "QT-01",
+   "b": 9,
+   "tu": "KINHDOANH",
+   "den": "PGDKD",
+   "loai": "approve",
+   "bm": "Giá bán",
+   "nd": "Áp giá bán, chọn phương án giá"
+  },
+  {
+   "qt": "QT-01",
+   "b": 10,
+   "tu": "KINHDOANH",
+   "den": "KHACHHANG",
+   "loai": "doc",
+   "bm": "QT01-BM07",
+   "nd": "Phát hành báo giá / hồ sơ chào giá"
+  },
+  {
+   "qt": "QT-01",
+   "b": 11,
+   "tu": "KHACHHANG",
+   "den": "KINHDOANH",
+   "loai": "info",
+   "bm": "Đồng ý",
+   "nd": "Khách đồng ý; cập nhật sổ BM04, sang QT-02",
+   "ai": "kh"
+  },
+  {
+   "qt": "QT-02",
+   "b": 1,
+   "tu": "KINHDOANH",
+   "den": "KINHDOANH",
+   "loai": "doc",
+   "bm": "HĐ kinh tế",
+   "nd": "Soạn hợp đồng kèm bản vẽ, dự toán"
+  },
+  {
+   "qt": "QT-02",
+   "b": 2,
+   "tu": "KINHDOANH",
+   "den": "PGDKD",
+   "loai": "approve",
+   "bm": "Dự thảo HĐ",
+   "nd": "Trình PGĐ xem xét hợp đồng"
+  },
+  {
+   "qt": "QT-02",
+   "b": 2,
+   "tu": "PGDKD",
+   "den": "GIAMDOC",
+   "loai": "approve",
+   "bm": "HĐ + BM03",
+   "nd": "Trình Giám đốc duyệt, ký hợp đồng",
+   "ai": "pgd"
+  },
+  {
+   "qt": "QT-02",
+   "b": 3,
+   "tu": "KINHDOANH",
+   "den": "KHACHHANG",
+   "loai": "doc",
+   "bm": "HĐ đã ký",
+   "nd": "Chuyển khách ký hợp đồng"
+  },
+  {
+   "qt": "QT-02",
+   "b": 4,
+   "tu": "KINHDOANH",
+   "den": "KETOAN",
+   "loai": "doc",
+   "bm": "QT02-BM01",
+   "nd": "Kế toán sao y, ghi sổ theo dõi HĐ"
+  },
+  {
+   "qt": "QT-03",
+   "b": 1,
+   "tu": "KETOAN",
+   "den": "QLDA",
+   "loai": "doc",
+   "bm": "Hồ sơ HĐ",
+   "nd": "Chuyển HĐ, bản vẽ, dự toán cho phụ trách dự án",
+   "ai": "kt_tt"
+  },
+  {
+   "qt": "QT-03",
+   "b": 2,
+   "tu": "PGDKD",
+   "den": "QLDA",
+   "loai": "approve",
+   "bm": "QT03-BM06",
+   "nd": "Phân công phụ trách, lệnh triển khai",
+   "ai": "pgd"
+  },
+  {
+   "qt": "QT-03",
+   "b": 3,
+   "tu": "QLDA",
+   "den": "QLDA",
+   "loai": "info",
+   "bm": "QT03-BM01",
+   "nd": "Lập kế hoạch tiến độ tổng thể"
+  },
+  {
+   "qt": "QT-03",
+   "b": 4,
+   "tu": "QLDA",
+   "den": "KYTHUAT",
+   "loai": "info",
+   "bm": "Mốc thiết kế",
+   "nd": "Điều phối: giao mốc thiết kế QT-04"
+  },
+  {
+   "qt": "QT-04",
+   "b": 2,
+   "tu": "KYTHUAT",
+   "den": "NCC",
+   "loai": "info",
+   "bm": "Catalogue",
+   "nd": "Thu thập catalogue, thông tin thiết bị",
+   "ai": "nv_tk"
+  },
+  {
+   "qt": "QT-04",
+   "b": 3,
+   "tu": "KYTHUAT",
+   "den": "KYTHUAT",
+   "loai": "doc",
+   "bm": "QT04-BM02",
+   "nd": "Thiết kế bản vẽ chế tạo, lắp đặt",
+   "ai": "nv_tk"
+  },
+  {
+   "qt": "QT-04",
+   "b": 4,
+   "tu": "KYTHUAT",
+   "den": "PGDKD",
+   "loai": "approve",
+   "bm": "Bản vẽ",
+   "nd": "PGĐKD duyệt bản vẽ",
+   "ai": "tpkt"
+  },
+  {
+   "qt": "QT-04",
+   "b": 5,
+   "tu": "KYTHUAT",
+   "den": "PGDKD",
+   "loai": "approve",
+   "bm": "QT04-BM01",
+   "nd": "Duyệt dự trù vật tư",
+   "ai": "tpkt"
+  },
+  {
+   "qt": "QT-04",
+   "b": 6,
+   "tu": "KYTHUAT",
+   "den": "MUAHANG",
+   "loai": "doc",
+   "bm": "DTVT + BM03",
+   "nd": "Bàn giao bản vẽ + DTVT cho Mua hàng",
+   "ai": "tpkt"
+  },
+  {
+   "qt": "QT-04",
+   "b": 6,
+   "tu": "KYTHUAT",
+   "den": "XUONG",
+   "loai": "doc",
+   "bm": "Lệnh SX",
+   "nd": "Bàn giao lệnh sản xuất + bản vẽ cho Xưởng",
+   "ai": "tpkt"
+  },
+  {
+   "qt": "QT-05",
+   "b": 2,
+   "tu": "MUAHANG",
+   "den": "NCC",
+   "loai": "doc",
+   "bm": "QT05-BM02",
+   "nd": "Gửi đề nghị báo giá ≥2 nhà cung cấp"
+  },
+  {
+   "qt": "QT-05",
+   "b": 2,
+   "tu": "NCC",
+   "den": "MUAHANG",
+   "loai": "doc",
+   "bm": "Báo giá NCC",
+   "nd": "NCC gửi báo giá",
+   "ai": "ncc"
+  },
+  {
+   "qt": "QT-05",
+   "b": 2,
+   "tu": "MUAHANG",
+   "den": "MUAHANG",
+   "loai": "alert",
+   "bm": "Chênh ≥10%",
+   "nd": "So sánh giá BM01: cảnh báo chênh ≥10% so với giá tham chiếu"
+  },
+  {
+   "qt": "QT-05",
+   "b": 3,
+   "tu": "MUAHANG",
+   "den": "GIAMDOC",
+   "loai": "approve",
+   "bm": "Đề nghị mua",
+   "nd": "Giám đốc duyệt mua hàng (Phụ lục B)"
+  },
+  {
+   "qt": "QT-05",
+   "b": 4,
+   "tu": "MUAHANG",
+   "den": "NCC",
+   "loai": "doc",
+   "bm": "Đơn đặt hàng",
+   "nd": "Gửi đơn đặt hàng / HĐ mua"
+  },
+  {
+   "qt": "QT-05",
+   "b": 4,
+   "tu": "MUAHANG",
+   "den": "KETOAN",
+   "loai": "money",
+   "bm": "Ưu tiên TT",
+   "nd": "Báo Kế toán ưu tiên thanh toán NCC"
+  },
+  {
+   "qt": "QT-05",
+   "b": 4,
+   "tu": "KETOAN",
+   "den": "NCC",
+   "loai": "money",
+   "bm": "Thanh toán",
+   "nd": "Chuyển khoản đặt cọc/thanh toán NCC",
+   "ai": "kt_tt"
+  },
+  {
+   "qt": "QT-05",
+   "b": 5,
+   "tu": "MUAHANG",
+   "den": "KHO",
+   "loai": "info",
+   "bm": "QT05-BM06",
+   "nd": "Báo kho ngày, số lượng hàng về"
+  },
+  {
+   "qt": "QT-07",
+   "b": 1,
+   "tu": "NCC",
+   "den": "KHO",
+   "loai": "goods",
+   "bm": "Hàng + chứng từ",
+   "nd": "NCC giao hàng về kho",
+   "xe": true
+  },
+  {
+   "qt": "QT-07",
+   "b": 1,
+   "tu": "KHO",
+   "den": "KHO",
+   "loai": "doc",
+   "bm": "Phiếu KT chất lượng",
+   "nd": "KCS kiểm tra chất lượng tại kho",
+   "ai": "kcs"
+  },
+  {
+   "qt": "QT-07",
+   "b": 2,
+   "tu": "KHO",
+   "den": "KETOAN",
+   "loai": "doc",
+   "bm": "QT07-BM01",
+   "nd": "Kế toán kho lập phiếu nhập 3 liên, thẻ kho BM02",
+   "ai": "thu_kho"
+  },
+  {
+   "qt": "QT-06",
+   "b": 1,
+   "tu": "XUONG",
+   "den": "XUONG",
+   "loai": "info",
+   "bm": "Lệnh SX",
+   "nd": "Quản đốc nhận lệnh, phân công tổ",
+   "ai": "quan_doc"
+  },
+  {
+   "qt": "QT-06",
+   "b": 2,
+   "tu": "XUONG",
+   "den": "KHO",
+   "loai": "doc",
+   "bm": "Phiếu yêu cầu",
+   "nd": "Xưởng lĩnh vật tư theo DTVT",
+   "ai": "to_truong"
+  },
+  {
+   "qt": "QT-06",
+   "b": 3,
+   "tu": "XUONG",
+   "den": "XUONG",
+   "loai": "doc",
+   "bm": "QT06-BM01",
+   "nd": "QC kiểm tra công đoạn cắt bẻ, phun panel",
+   "ai": "qc"
+  },
+  {
+   "qt": "QT-06",
+   "b": 4,
+   "tu": "XUONG",
+   "den": "XUONG",
+   "loai": "alert",
+   "bm": "QT06-BM03",
+   "nd": "Phát hiện sản phẩm không phù hợp, lập phiếu",
+   "ai": "qc"
+  },
+  {
+   "qt": "QT-06",
+   "b": 5,
+   "tu": "XUONG",
+   "den": "KHO",
+   "loai": "goods",
+   "bm": "QT06-BM02 + PNK",
+   "nd": "Nghiệm thu thành phẩm, dán tem, nhập kho",
+   "ai": "quan_doc"
+  },
+  {
+   "qt": "QT-06",
+   "b": 6,
+   "tu": "XUONG",
+   "den": "QLDA",
+   "loai": "info",
+   "bm": "QT06-BM04",
+   "nd": "Báo cáo tiến độ sản xuất tuần",
+   "ai": "quan_doc"
+  },
+  {
+   "qt": "QT-09",
+   "b": 1,
+   "tu": "QLDA",
+   "den": "QLCT",
+   "loai": "doc",
+   "bm": "Hồ sơ triển khai",
+   "nd": "Chuyển HĐ, bản vẽ, tiến độ tổng cho QLCT"
+  },
+  {
+   "qt": "QT-09",
+   "b": 2,
+   "tu": "QLCT",
+   "den": "KHACHHANG",
+   "loai": "info",
+   "bm": "QT09-BM02",
+   "nd": "Họp giao ban với CĐT, chốt tiến độ chi tiết",
+   "ai": "tp_qlct"
+  },
+  {
+   "qt": "QT-09",
+   "b": 2,
+   "tu": "QLCT",
+   "den": "THAUPHU",
+   "loai": "doc",
+   "bm": "HĐ thầu phụ",
+   "nd": "Chọn thầu phụ điện – điều khiển, cách nhiệt",
+   "ai": "tp_qlct"
+  },
+  {
+   "qt": "QT-09",
+   "b": 3,
+   "tu": "QLCT",
+   "den": "TOTHICONG",
+   "loai": "info",
+   "bm": "Lệnh điều động",
+   "nd": "Phân công nhóm trưởng, thủ kho công trình",
+   "ai": "tp_qlct"
+  },
+  {
+   "qt": "QT-12",
+   "b": 1,
+   "tu": "QLCT",
+   "den": "KETOAN",
+   "loai": "money",
+   "bm": "QT12-BM01 03-TT",
+   "nd": "Đề nghị tạm ứng chi phí công trình",
+   "ai": "nv_qlct"
+  },
+  {
+   "qt": "QT-12",
+   "b": 2,
+   "tu": "KETOAN",
+   "den": "KETOAN",
+   "loai": "doc",
+   "bm": "Tạm ứng cũ",
+   "nd": "Kiểm tra chứng từ, tạm ứng cũ chưa giải chi",
+   "ai": "kt_tt"
+  },
+  {
+   "qt": "QT-12",
+   "b": 3,
+   "tu": "KETOAN",
+   "den": "GIAMDOC",
+   "loai": "approve",
+   "bm": "Đề nghị TƯ",
+   "nd": "Trình Giám đốc duyệt tạm ứng",
+   "ai": "kt_tt"
+  },
+  {
+   "qt": "QT-12",
+   "b": 4,
+   "tu": "KETOAN",
+   "den": "QLCT",
+   "loai": "money",
+   "bm": "Phiếu chi",
+   "nd": "Thủ quỹ chi tiền tạm ứng",
+   "ai": "thu_quy"
+  },
+  {
+   "qt": "QT-07",
+   "b": 3,
+   "tu": "TOTHICONG",
+   "den": "KHO",
+   "loai": "doc",
+   "bm": "DTVT",
+   "nd": "Đề nghị xuất vật tư lắp đặt",
+   "ai": "thu_kho_ct"
+  },
+  {
+   "qt": "QT-07",
+   "b": 4,
+   "tu": "KHO",
+   "den": "MUAHANG",
+   "loai": "alert",
+   "bm": "Thiếu vật tư",
+   "nd": "Kiểm tồn: báo vật tư cần mua trong 6 giờ",
+   "ai": "ql_kho"
+  },
+  {
+   "qt": "QT-07",
+   "b": 5,
+   "tu": "KHO",
+   "den": "GIAONHAN",
+   "loai": "goods",
+   "bm": "Phiếu xuất kho",
+   "nd": "Soạn hàng, quét mã, đóng kiện",
+   "ai": "ql_kho"
+  },
+  {
+   "qt": "QT-08",
+   "b": 4,
+   "tu": "KHO",
+   "den": "GIAONHAN",
+   "loai": "doc",
+   "bm": "Niêm phong",
+   "nd": "Bàn giao Kho → Tài xế: kiểm đếm, niêm phong",
+   "ai": "thu_kho"
+  },
+  {
+   "qt": "QT-08",
+   "b": 5,
+   "tu": "GIAONHAN",
+   "den": "CONGTRUONG",
+   "loai": "goods",
+   "bm": "QT08-BM01",
+   "nd": "Xe chở hàng ra công trường",
+   "xe": true
+  },
+  {
+   "qt": "QT-07",
+   "b": 6,
+   "tu": "TOTHICONG",
+   "den": "CONGTRUONG",
+   "loai": "doc",
+   "bm": "QT07-BM03, BM05",
+   "nd": "Thủ kho CT nhận hàng, cấp phát, ghi sổ vật tư",
+   "ai": "thu_kho_ct"
+  },
+  {
+   "qt": "QT-09",
+   "b": 4,
+   "tu": "TOTHICONG",
+   "den": "CONGTRUONG",
+   "loai": "info",
+   "bm": "QT09-BM03",
+   "nd": "Thi công, ghi nhật ký công trình",
+   "ai": "nhom_truong"
+  },
+  {
+   "qt": "QT-09",
+   "b": 4,
+   "tu": "QLCT",
+   "den": "QLDA",
+   "loai": "info",
+   "bm": "Báo cáo tuần",
+   "nd": "Báo cáo tuần, khối lượng tập kết BM12/BM14",
+   "ai": "nv_qlct"
+  },
+  {
+   "qt": "QT-03",
+   "b": 4,
+   "tu": "QLDA",
+   "den": "QLDA",
+   "loai": "alert",
+   "bm": "QT03-BM03",
+   "nd": "Báo cáo tiến độ: hạng mục CHẬM SO KH (≤ −15%)"
+  },
+  {
+   "qt": "QT-03",
+   "b": 5,
+   "tu": "QLDA",
+   "den": "KINHDOANH",
+   "loai": "doc",
+   "bm": "QT03-BM02",
+   "nd": "Phát sinh khối lượng: lập phụ lục HĐ"
+  },
+  {
+   "qt": "QT-03",
+   "b": 5,
+   "tu": "KINHDOANH",
+   "den": "GIAMDOC",
+   "loai": "approve",
+   "bm": "Phụ lục HĐ",
+   "nd": "Trình Giám đốc duyệt phụ lục"
+  },
+  {
+   "qt": "QT-09",
+   "b": 5,
+   "tu": "KIEMDINH",
+   "den": "CONGTRUONG",
+   "loai": "doc",
+   "bm": "QT09-BM04",
+   "nd": "Thử bền, thử kín; kiểm định an toàn",
+   "ai": "kd"
+  },
+  {
+   "qt": "QT-09",
+   "b": 6,
+   "tu": "KYTHUAT",
+   "den": "CONGTRUONG",
+   "loai": "doc",
+   "bm": "QT09-BM08…BM10",
+   "nd": "Chạy thử không tải, có tải, đo công suất BM13",
+   "ai": "ppkt"
+  },
+  {
+   "qt": "QT-09",
+   "b": 7,
+   "tu": "QLCT",
+   "den": "KHACHHANG",
+   "loai": "approve",
+   "bm": "QT09-BM05, BM11",
+   "nd": "Nghiệm thu bàn giao, quyết toán với CĐT",
+   "ai": "tp_qlct"
+  },
+  {
+   "qt": "QT-03",
+   "b": 6,
+   "tu": "QLDA",
+   "den": "KETOAN",
+   "loai": "money",
+   "bm": "QT03-BM05",
+   "nd": "Đề nghị thanh toán theo HĐ"
+  },
+  {
+   "qt": "QT-03",
+   "b": 6,
+   "tu": "KHACHHANG",
+   "den": "KETOAN",
+   "loai": "money",
+   "bm": "Thanh toán",
+   "nd": "Khách thanh toán đợt nghiệm thu",
+   "ai": "kh"
+  },
+  {
+   "qt": "QT-12",
+   "b": 5,
+   "tu": "QLCT",
+   "den": "KETOAN",
+   "loai": "money",
+   "bm": "QT12-BM01 04-TT",
+   "nd": "Thanh toán tạm ứng kèm chứng từ",
+   "ai": "nv_qlct"
+  },
+  {
+   "qt": "QT-07",
+   "b": 7,
+   "tu": "CONGTRUONG",
+   "den": "KHO",
+   "loai": "goods",
+   "bm": "QT07-BM04",
+   "nd": "Kết thúc công trình: trả vật tư thừa về kho",
+   "xe": true
+  },
+  {
+   "qt": "QT-03",
+   "b": 7,
+   "tu": "QLCT",
+   "den": "QLDA",
+   "loai": "doc",
+   "bm": "Hồ sơ hoàn công",
+   "nd": "Tổng hợp hồ sơ hoàn công",
+   "ai": "tp_qlct"
+  },
+  {
+   "qt": "QT-03",
+   "b": 8,
+   "tu": "QLDA",
+   "den": "KETOAN",
+   "loai": "doc",
+   "bm": "QT03-BM04",
+   "nd": "Thanh lý hợp đồng"
+  },
+  {
+   "qt": "QT-03",
+   "b": 8,
+   "tu": "QLDA",
+   "den": "BAOHANH",
+   "loai": "info",
+   "bm": "QT10-BM04",
+   "nd": "Chuyển thông tin bảo hành 12 tháng sang QT-10"
+  },
+  {
+   "qt": "QT-03",
+   "b": 8,
+   "tu": "QLDA",
+   "den": "ISO",
+   "loai": "doc",
+   "bm": "Lưu trữ",
+   "nd": "Lưu toàn bộ hồ sơ dự án"
+  },
+  {
+   "qt": "QT-10",
+   "b": 1,
+   "tu": "KHACHHANG",
+   "den": "BAOHANH",
+   "loai": "alert",
+   "bm": "QT10-BM01",
+   "nd": "Khách báo sự cố, yêu cầu sửa chữa",
+   "ai": "kh"
+  },
+  {
+   "qt": "QT-10",
+   "b": 2,
+   "tu": "BAOHANH",
+   "den": "KINHDOANH",
+   "loai": "info",
+   "bm": "Hạn BH",
+   "nd": "Kiểm tra còn hạn bảo hành 12 tháng",
+   "ai": "nv_bh"
+  },
+  {
+   "qt": "QT-10",
+   "b": 4,
+   "tu": "BAOHANH",
+   "den": "KHO",
+   "loai": "doc",
+   "bm": "Dự trù vật tư",
+   "nd": "Lĩnh vật tư thay thế",
+   "ai": "nv_bh"
+  },
+  {
+   "qt": "QT-10",
+   "b": 5,
+   "tu": "BAOHANH",
+   "den": "KHACHHANG",
+   "loai": "doc",
+   "bm": "QT10-BM02, BM03",
+   "nd": "Bảo trì, sửa chữa; cập nhật lý lịch thiết bị",
+   "ai": "nv_bh"
+  },
+  {
+   "qt": "QT-10",
+   "b": 7,
+   "tu": "KINHDOANH",
+   "den": "KETOAN",
+   "loai": "money",
+   "bm": "Hóa đơn",
+   "nd": "Ngoài bảo hành: chuyển Kế toán xuất hóa đơn"
+  },
+  {
+   "qt": "QT-11",
+   "b": 1,
+   "tu": "KHACHHANG",
+   "den": "KINHDOANH",
+   "loai": "alert",
+   "bm": "QT11-BM01",
+   "nd": "Khách khiếu nại chất lượng lắp đặt",
+   "ai": "kh"
+  },
+  {
+   "qt": "QT-11",
+   "b": 2,
+   "tu": "KINHDOANH",
+   "den": "QLCT",
+   "loai": "alert",
+   "bm": "QT11-BM02",
+   "nd": "Khiếu nại nặng: phiếu yêu cầu giải quyết"
+  },
+  {
+   "qt": "QT-11",
+   "b": 3,
+   "tu": "QLCT",
+   "den": "GIAMDOC",
+   "loai": "approve",
+   "bm": "Biện pháp",
+   "nd": "Vượt thẩm quyền: trình Ban Giám đốc",
+   "ai": "tp_qlct"
+  },
+  {
+   "qt": "QT-11",
+   "b": 4,
+   "tu": "QLCT",
+   "den": "KHACHHANG",
+   "loai": "info",
+   "bm": "≤ 24 giờ",
+   "nd": "Giải quyết cho khách trong 24 giờ",
+   "ai": "nv_qlct"
+  },
+  {
+   "qt": "QT-11",
+   "b": 6,
+   "tu": "KINHDOANH",
+   "den": "QLDA",
+   "loai": "doc",
+   "bm": "QT11-BM03",
+   "nd": "Thống kê khiếu nại định kỳ"
+  },
+  {
+   "qt": "QT-13",
+   "b": 1,
+   "tu": "KYTHUAT",
+   "den": "ISO",
+   "loai": "doc",
+   "bm": "Tài liệu sửa",
+   "nd": "Gửi biểu mẫu sửa đổi để kiểm soát tên, phiên bản",
+   "ai": "ppkt"
+  },
+  {
+   "qt": "QT-13",
+   "b": 3,
+   "tu": "ISO",
+   "den": "ISO",
+   "loai": "doc",
+   "bm": "Lịch sử hiệu chỉnh",
+   "nd": "Tăng phiên bản, ghi lịch sử, cập nhật DM01"
+  },
+  {
+   "qt": "QT-13",
+   "b": 4,
+   "tu": "ISO",
+   "den": "GIAMDOC",
+   "loai": "approve",
+   "bm": "Ban hành",
+   "nd": "Trình Giám đốc duyệt ban hành"
+  },
+  {
+   "qt": "QT-13",
+   "b": 5,
+   "tu": "ISO",
+   "den": "XUONG",
+   "loai": "info",
+   "bm": "Hết hiệu lực",
+   "nd": "Thu hồi tài liệu cũ, phát bản mới"
+  },
+  {
+   "qt": "QT-14",
+   "b": 1,
+   "tu": "KETOAN",
+   "den": "PGDKD",
+   "loai": "doc",
+   "bm": "BCTC, số liệu quý",
+   "nd": "Kế toán trưởng chốt số liệu",
+   "ai": "ktt"
+  },
+  {
+   "qt": "QT-14",
+   "b": 3,
+   "tu": "PGDKD",
+   "den": "PGDKD",
+   "loai": "info",
+   "bm": "QT14-BM01",
+   "nd": "Phân tích chỉ số, dòng tiền",
+   "ai": "pgd"
+  },
+  {
+   "qt": "QT-14",
+   "b": 4,
+   "tu": "PGDKD",
+   "den": "GIAMDOC",
+   "loai": "doc",
+   "bm": "QT14-BM02",
+   "nd": "Báo cáo đánh giá hiệu quả kinh doanh",
+   "ai": "pgd"
+  },
+  {
+   "qt": "QT-14",
+   "b": 5,
+   "tu": "GIAMDOC",
+   "den": "HOPLD",
+   "loai": "approve",
+   "bm": "QT14-BM05",
+   "nd": "Họp xem xét của lãnh đạo",
+   "hop": [
+    "PGDKD",
+    "KINHDOANH",
+    "KYTHUAT",
+    "QLDA",
+    "KETOAN",
+    "MUAHANG",
+    "XUONG",
+    "QLCT"
+   ]
+  },
+  {
+   "qt": "QT-14",
+   "b": 6,
+   "tu": "QLDA",
+   "den": "PGDKD",
+   "loai": "info",
+   "bm": "QT14-BM04",
+   "nd": "Báo cáo công việc tuần của phòng"
+  }
+ ],
+ "co_so": {
+  "vp": "Văn phòng NASA – 2 tầng, mỗi tầng 500 m² (25 × 20 m)",
+  "xuong": "Xưởng sản xuất NASA – 5.000 m² (100 × 50 m), địa điểm riêng"
+ }
+}

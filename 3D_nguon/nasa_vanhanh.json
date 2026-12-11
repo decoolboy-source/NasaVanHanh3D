@@ -1,8 +1,8 @@
 {
- "phien_ban": "R03",
- "ngay": "2026-12-11",
+ "phien_ban": "R04",
+ "ngay": "2026-12-12",
  "can_cu": "NASA-ST01 Sổ tay quy trình; 14 bản tóm tắt NASA-QT-01…QT-13 (20260821), QT-14 (20260926); DM01",
- "ghi_chu": "Một file dữ liệu dùng chung cho mô hình 3D và để xây AI agent. Toạ độ [x1,y1,x2,y2] tính bằng m, x = đông, y = bắc. 'co_so': 'vp' = Văn phòng NASA 2 tầng, mỗi tầng 500 m² (25 × 20 m), 'tang' 0/1 = tầng 1/2; 'xuong' = Xưởng sản xuất NASA 5.000 m² (100 × 50 m) ở địa điểm riêng. Kích thước từng cơ sở theo tỷ lệ; khoảng cách giữa hai cơ sở và vị trí đối tác ngoài là minh họa. Mục có 'de_xuat': true là đề xuất của mô hình, chưa có trong quy trình ban hành.",
+ "ghi_chu": "Một file dữ liệu dùng chung cho mô hình 3D và để xây AI agent. Toạ độ [x1,y1,x2,y2] tính bằng m, x = đông, y = bắc. 'co_so': 'vp' = Văn phòng NASA 2 tầng, mỗi tầng 500 m² (25 × 20 m), 'tang' 0/1 = tầng 1/2; 'xuong' = Xưởng sản xuất NASA 5.000 m² (100 × 50 m) ở địa điểm riêng; 'dhx' = nhà điều hành xưởng 3 tầng đặt trước xưởng, chứa các phòng điều hành xưởng ('tang' 0/1/2). Kích thước từng cơ sở theo tỷ lệ; khoảng cách giữa hai cơ sở và vị trí đối tác ngoài là minh họa. Mục có 'de_xuat': true là đề xuất của mô hình, chưa có trong quy trình ban hành.",
  "loai_luong": {
   "doc": {
    "ten": "Hồ sơ, biểu mẫu",
@@ -31,7 +31,8 @@
  },
  "tang": [
   "Tầng 1",
-  "Tầng 2"
+  "Tầng 2",
+  "Tầng 3"
  ],
  "phong_ban": [
   {
@@ -40,9 +41,9 @@
    "tang": 0,
    "rect": [
     60,
-    69,
-    118,
-    102
+    96,
+    160,
+    124
    ],
    "mau": "#b91c1c",
    "chu_tri": [
@@ -105,10 +106,10 @@
    "ten": "Kho vật tư – thành phẩm",
    "tang": 0,
    "rect": [
-    118,
-    69,
-    160,
-    102
+    60,
+    74,
+    124,
+    92
    ],
    "mau": "#0e7490",
    "chu_tri": [
@@ -165,9 +166,9 @@
    "tang": 0,
    "rect": [
     124,
-    52,
+    74,
     160,
-    65
+    92
    ],
    "mau": "#15803d",
    "chu_tri": [
@@ -242,10 +243,10 @@
    "ten": "Dịch vụ – bảo trì, bảo hành",
    "tang": 0,
    "rect": [
-    94,
-    52,
-    110,
-    65
+    70,
+    62,
+    90,
+    68
    ],
    "mau": "#0d9488",
    "chu_tri": [
@@ -282,17 +283,17 @@
     ],
     "nguoi_duyet": "Xưởng/Kỹ thuật; ngoài bảo hành thì báo giá theo QT-01 rút gọn"
    },
-   "co_so": "xuong"
+   "co_so": "dhx"
   },
   {
    "id": "QLCT",
    "ten": "Phòng Quản lý công trình",
-   "tang": 0,
+   "tang": 1,
    "rect": [
-    60,
-    52,
-    76,
-    65
+    66,
+    54,
+    90,
+    60
    ],
    "mau": "#be185d",
    "chu_tri": [
@@ -339,17 +340,17 @@
     ],
     "nguoi_duyet": "TP QLCT; nghiệm thu ký cùng CĐT và giám sát"
    },
-   "co_so": "xuong"
+   "co_so": "dhx"
   },
   {
    "id": "TOTHICONG",
    "ten": "Tổ thi công – thủ kho công trình",
    "tang": 0,
    "rect": [
-    76,
-    52,
-    94,
-    65
+    66,
+    54,
+    90,
+    60
    ],
    "mau": "#9f1239",
    "chu_tri": [],
@@ -388,7 +389,7 @@
     ],
     "nguoi_duyet": "Phụ trách công trình"
    },
-   "co_so": "xuong"
+   "co_so": "dhx"
   },
   {
    "id": "KINHDOANH",
@@ -617,12 +618,12 @@
   {
    "id": "HOPDA",
    "ten": "Phòng họp giao ban – dự án",
-   "tang": 0,
+   "tang": 1,
    "rect": [
-    110,
-    52,
-    124,
-    65
+    70,
+    62,
+    90,
+    68
    ],
    "mau": "#64748b",
    "chu_tri": [],
@@ -642,7 +643,7 @@
     "dau_ra": [],
     "nguoi_duyet": "—"
    },
-   "co_so": "xuong"
+   "co_so": "dhx"
   },
   {
    "id": "KETOAN",
@@ -2970,6 +2971,7 @@
  ],
  "co_so": {
   "vp": "Văn phòng NASA – 2 tầng, mỗi tầng 500 m² (25 × 20 m)",
-  "xuong": "Xưởng sản xuất NASA – 5.000 m² (100 × 50 m), địa điểm riêng"
+  "xuong": "Xưởng sản xuất NASA – 5.000 m² (100 × 50 m), địa điểm riêng",
+  "dhx": "Nhà điều hành xưởng – 3 tầng, đặt trước xưởng sản xuất (24 × 14 m mỗi tầng, minh họa)"
  }
 }
