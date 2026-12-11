@@ -2,7 +2,7 @@
 Nguồn: khung.html (giao diện + logic), nasa_vanhanh.json (phòng ban, quy trình, luồng, đề xuất agent),
 three_r128_orbit.html (three.js r128 + OrbitControls nhúng sẵn), logo_nasa.png.
 Chạy: python build_3d.py  → ../index.html
-R00 11/12/2026: anh Đệ chốt tòa nhà tối đa 3 tầng (bản R00 lưu ở *_R00.*). R01 11/12/2026: anh Đệ yêu cầu giảm còn 2 tầng, đủ 14 quy trình, nhân viên theo vai trò. R02 11/12/2026: anh Đệ yêu cầu tách xưởng sản xuất (xưởng, kho, giao nhận) ra địa điểm riêng, khối văn phòng giữ 2 tầng (bản R01 lưu ở *_R01.*).
+R00 11/12/2026: anh Đệ chốt tòa nhà tối đa 3 tầng (bản R00 lưu ở *_R00.*). R01 11/12/2026: anh Đệ yêu cầu giảm còn 2 tầng, đủ 14 quy trình, nhân viên theo vai trò. R02 11/12/2026: anh Đệ yêu cầu tách xưởng sản xuất (xưởng, kho, giao nhận) ra địa điểm riêng, khối văn phòng giữ 2 tầng (bản R01 lưu ở *_R01.*). R03 11/12/2026: anh Đệ yêu cầu xưởng 5.000 m², văn phòng NASA 1 tầng 500 m², bố trí lại hợp lý, bỏ nhà xung quanh (bản R02 lưu ở *_R02.*).
 """
 import base64, json, os
 H = os.path.dirname(os.path.abspath(__file__))

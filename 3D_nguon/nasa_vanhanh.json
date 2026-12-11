@@ -1,8 +1,8 @@
 {
- "phien_ban": "R02",
+ "phien_ban": "R03",
  "ngay": "2026-12-11",
  "can_cu": "NASA-ST01 Sổ tay quy trình; 14 bản tóm tắt NASA-QT-01…QT-13 (20260821), QT-14 (20260926); DM01",
- "ghi_chu": "Một file dữ liệu dùng chung cho mô hình 3D và để xây AI agent. Toạ độ phòng [x1,y1,x2,y2] tính bằng m, x = đông, y = bắc; tầng 0/1 = tầng 1/2 của khối văn phòng. Phòng có 'co_so': 'xuong' nằm ở xưởng sản xuất – địa điểm riêng, tách khỏi khối văn phòng (khoảng cách giữa hai nơi là minh họa, không theo tỷ lệ). Mục có 'de_xuat': true là đề xuất của mô hình, chưa có trong quy trình ban hành.",
+ "ghi_chu": "Một file dữ liệu dùng chung cho mô hình 3D và để xây AI agent. Toạ độ [x1,y1,x2,y2] tính bằng m, x = đông, y = bắc. 'co_so': 'vp' = Văn phòng NASA 1 tầng 500 m² (25 × 20 m); 'xuong' = Xưởng sản xuất NASA 5.000 m² (100 × 50 m) ở địa điểm riêng. Kích thước từng cơ sở theo tỷ lệ; khoảng cách giữa hai cơ sở và vị trí đối tác ngoài là minh họa. Mục có 'de_xuat': true là đề xuất của mô hình, chưa có trong quy trình ban hành.",
  "loai_luong": {
   "doc": {
    "ten": "Hồ sơ, biểu mẫu",
@@ -30,8 +30,7 @@
   }
  },
  "tang": [
-  "Văn phòng · Tầng 1 – Sảnh, dịch vụ – bảo hành, quản lý công trình, tổ thi công, lưu trữ tài liệu, họp giao ban",
-  "Văn phòng · Tầng 2 – Ban giám đốc, kinh doanh, kỹ thuật, dự án, mua hàng, kế toán, AI"
+  "1 tầng"
  ],
  "phong_ban": [
   {
@@ -39,10 +38,10 @@
    "ten": "Xưởng sản xuất",
    "tang": 0,
    "rect": [
-    6,
-    100,
-    32,
-    113
+    60,
+    69,
+    118,
+    102
    ],
    "mau": "#b91c1c",
    "chu_tri": [
@@ -105,10 +104,10 @@
    "ten": "Kho vật tư – thành phẩm",
    "tang": 0,
    "rect": [
-    32,
-    100,
-    52,
-    113
+    118,
+    69,
+    160,
+    102
    ],
    "mau": "#0e7490",
    "chu_tri": [
@@ -164,10 +163,10 @@
    "ten": "Giao nhận – vận chuyển",
    "tang": 0,
    "rect": [
+    124,
     52,
-    100,
-    66,
-    113
+    160,
+    65
    ],
    "mau": "#15803d",
    "chu_tri": [
@@ -207,10 +206,10 @@
    "ten": "Sảnh – lễ tân",
    "tang": 0,
    "rect": [
-    6,
-    17,
-    16,
-    30
+    0,
+    0,
+    4,
+    8.5
    ],
    "mau": "#64748b",
    "chu_tri": [],
@@ -234,17 +233,18 @@
     "dau_vao": [],
     "dau_ra": [],
     "nguoi_duyet": "—"
-   }
+   },
+   "co_so": "vp"
   },
   {
    "id": "BAOHANH",
    "ten": "Dịch vụ – bảo trì, bảo hành",
    "tang": 0,
    "rect": [
-    30,
-    0,
-    56,
-    13
+    94,
+    52,
+    110,
+    65
    ],
    "mau": "#0d9488",
    "chu_tri": [
@@ -280,17 +280,18 @@
      "Đề nghị xuất hóa đơn (ngoài bảo hành)"
     ],
     "nguoi_duyet": "Xưởng/Kỹ thuật; ngoài bảo hành thì báo giá theo QT-01 rút gọn"
-   }
+   },
+   "co_so": "xuong"
   },
   {
    "id": "QLCT",
    "ten": "Phòng Quản lý công trình",
    "tang": 0,
    "rect": [
-    16,
-    17,
-    50,
-    30
+    60,
+    52,
+    76,
+    65
    ],
    "mau": "#be185d",
    "chu_tri": [
@@ -336,17 +337,18 @@
      "Bộ hoàn công"
     ],
     "nguoi_duyet": "TP QLCT; nghiệm thu ký cùng CĐT và giám sát"
-   }
+   },
+   "co_so": "xuong"
   },
   {
    "id": "TOTHICONG",
    "ten": "Tổ thi công – thủ kho công trình",
    "tang": 0,
    "rect": [
-    56,
-    0,
-    84,
-    13
+    76,
+    52,
+    94,
+    65
    ],
    "mau": "#9f1239",
    "chu_tri": [],
@@ -384,17 +386,18 @@
      "QT07-BM03, BM05"
     ],
     "nguoi_duyet": "Phụ trách công trình"
-   }
+   },
+   "co_so": "xuong"
   },
   {
    "id": "KINHDOANH",
    "ten": "Phòng Kinh doanh",
-   "tang": 1,
+   "tang": 0,
    "rect": [
-    6,
+    4,
     0,
-    22,
-    13
+    10,
+    8.5
    ],
    "mau": "#2563eb",
    "chu_tri": [
@@ -438,17 +441,18 @@
      "QT11-BM01…BM03"
     ],
     "nguoi_duyet": "PGĐ Kinh doanh chốt giá; Giám đốc ký HĐ"
-   }
+   },
+   "co_so": "vp"
   },
   {
    "id": "KYTHUAT",
    "ten": "Phòng Kỹ thuật – Thiết kế",
-   "tang": 1,
+   "tang": 0,
    "rect": [
-    22,
+    10,
     0,
-    44,
-    13
+    18,
+    8.5
    ],
    "mau": "#4f46e5",
    "chu_tri": [
@@ -503,17 +507,18 @@
      "QT04-BM01…BM03"
     ],
     "nguoi_duyet": "TPKT/PPKT kiểm tra; PGĐ Kinh doanh duyệt cuối"
-   }
+   },
+   "co_so": "vp"
   },
   {
    "id": "MUAHANG",
    "ten": "Phòng Mua hàng",
-   "tang": 1,
+   "tang": 0,
    "rect": [
-    44,
+    18,
     0,
-    58,
-    13
+    22,
+    8.5
    ],
    "mau": "#ea580c",
    "chu_tri": [
@@ -551,17 +556,18 @@
      "Đơn đặt hàng"
     ],
     "nguoi_duyet": "Giám đốc duyệt mọi đơn hàng (Phụ lục B)"
-   }
+   },
+   "co_so": "vp"
   },
   {
    "id": "QLDA",
    "ten": "Ban Quản lý dự án (điều phối trung tâm)",
-   "tang": 1,
+   "tang": 0,
    "rect": [
-    6,
-    17,
-    24,
-    30
+    19,
+    11,
+    22,
+    20
    ],
    "mau": "#0a6ebd",
    "chu_tri": [
@@ -604,17 +610,18 @@
      "QT03-BM01…BM06"
     ],
     "nguoi_duyet": "PGĐ phụ trách phân công; Giám đốc duyệt phụ lục"
-   }
+   },
+   "co_so": "vp"
   },
   {
    "id": "HOPDA",
    "ten": "Phòng họp giao ban – dự án",
    "tang": 0,
    "rect": [
-    50,
-    17,
-    84,
-    30
+    110,
+    52,
+    124,
+    65
    ],
    "mau": "#64748b",
    "chu_tri": [],
@@ -633,17 +640,18 @@
     "dau_vao": [],
     "dau_ra": [],
     "nguoi_duyet": "—"
-   }
+   },
+   "co_so": "xuong"
   },
   {
    "id": "KETOAN",
    "ten": "Phòng Kế toán – Tài chính",
-   "tang": 1,
+   "tang": 0,
    "rect": [
-    24,
-    17,
-    46,
-    30
+    14,
+    11,
+    19,
+    20
    ],
    "mau": "#ca8a04",
    "chu_tri": [
@@ -697,17 +705,18 @@
      "Số liệu quản trị quý"
     ],
     "nguoi_duyet": "Giám đốc duyệt mọi khoản tạm ứng; agent không chi tiền"
-   }
+   },
+   "co_so": "vp"
   },
   {
    "id": "GIAMDOC",
    "ten": "Giám đốc",
-   "tang": 1,
+   "tang": 0,
    "rect": [
-    58,
     0,
-    70,
-    13
+    11,
+    4.5,
+    20
    ],
    "mau": "#1e293b",
    "chu_tri": [],
@@ -741,17 +750,18 @@
      "Danh sách chờ duyệt"
     ],
     "nguoi_duyet": "Giám đốc"
-   }
+   },
+   "co_so": "vp"
   },
   {
    "id": "PGDKD",
    "ten": "Phó Giám đốc Kinh doanh",
-   "tang": 1,
+   "tang": 0,
    "rect": [
-    70,
-    0,
-    84,
-    13
+    4.5,
+    11,
+    8.5,
+    20
    ],
    "mau": "#334155",
    "chu_tri": [
@@ -789,17 +799,18 @@
      "QT14-BM01, BM02"
     ],
     "nguoi_duyet": "Giám đốc kết luận tại họp xem xét"
-   }
+   },
+   "co_so": "vp"
   },
   {
    "id": "HOPLD",
    "ten": "Phòng họp xem xét lãnh đạo",
-   "tang": 1,
+   "tang": 0,
    "rect": [
-    46,
-    17,
-    62,
-    30
+    8.5,
+    11,
+    14,
+    20
    ],
    "mau": "#475569",
    "chu_tri": [],
@@ -816,17 +827,18 @@
     "dau_vao": [],
     "dau_ra": [],
     "nguoi_duyet": "Giám đốc chủ trì"
-   }
+   },
+   "co_so": "vp"
   },
   {
    "id": "ISO",
    "ten": "Kiểm soát tài liệu – lưu trữ",
    "tang": 0,
    "rect": [
-    6,
+    22,
     0,
-    30,
-    13
+    25,
+    8.5
    ],
    "mau": "#0f766e",
    "chu_tri": [
@@ -862,17 +874,18 @@
      "DM01, tài liệu ban hành"
     ],
     "nguoi_duyet": "Giám đốc duyệt ban hành"
-   }
+   },
+   "co_so": "vp"
   },
   {
    "id": "AIHUB",
    "ten": "Trung tâm điều phối AI agent (đề xuất)",
-   "tang": 1,
+   "tang": 0,
    "rect": [
-    62,
-    17,
-    84,
-    30
+    22,
+    11,
+    25,
+    20
    ],
    "mau": "#7c3aed",
    "de_xuat": true,
@@ -900,7 +913,8 @@
      "Nhắc việc, nhật ký"
     ],
     "nguoi_duyet": "PGĐ Kinh doanh"
-   }
+   },
+   "co_so": "vp"
   },
   {
    "id": "KHACHHANG",
@@ -908,24 +922,28 @@
    "tang": 0,
    "ngoai": true,
    "rect": [
-    -34,
-    36,
-    -16,
-    50
+    -44,
+    14,
+    -26,
+    28
    ],
    "mau": "#0891b2",
    "cua": [
-    -16,
-    43
+    -26,
+    21
    ],
    "duong": [
     [
-     -6,
-     40
+     -16,
+     21
     ],
     [
-     11,
-     34
+     -16,
+     -6
+    ],
+    [
+     -6,
+     -6
     ]
    ],
    "vai_tro": [
@@ -955,28 +973,28 @@
    "tang": 0,
    "ngoai": true,
    "rect": [
+    -44,
     -34,
-    -24,
-    -16,
-    -8
+    -26,
+    -18
    ],
    "mau": "#a16207",
    "cua": [
-    -16,
-    -16
+    -26,
+    -26
    ],
    "duong": [
     [
-     -8,
-     -16
+     -16,
+     -26
     ],
     [
-     -8,
-     34
+     -16,
+     -6
     ],
     [
-     11,
-     34
+     -6,
+     -6
     ]
    ],
    "vai_tro": [
@@ -999,28 +1017,28 @@
    "tang": 0,
    "ngoai": true,
    "rect": [
-    100,
-    -14,
-    134,
-    14
+    184,
+    -24,
+    218,
+    10
    ],
    "mau": "#78716c",
    "cua": [
-    100,
-    6
+    184,
+    -6
    ],
    "duong": [
     [
-     92,
-     6
+     176,
+     -6
     ],
     [
-     92,
-     34
+     50,
+     -6
     ],
     [
-     11,
-     34
+     -6,
+     -6
     ]
    ],
    "vai_tro": [
@@ -1043,28 +1061,36 @@
    "tang": 0,
    "ngoai": true,
    "rect": [
-    100,
-    24,
-    114,
-    36
+    184,
+    22,
+    198,
+    34
    ],
    "mau": "#57534e",
    "cua": [
-    100,
-    30
+    191,
+    22
    ],
    "duong": [
     [
-     92,
-     30
+     191,
+     16
     ],
     [
-     92,
-     34
+     176,
+     16
     ],
     [
-     11,
-     34
+     176,
+     -6
+    ],
+    [
+     50,
+     -6
+    ],
+    [
+     -6,
+     -6
     ]
    ],
    "vai_tro": [
@@ -1085,32 +1111,36 @@
    "tang": 0,
    "ngoai": true,
    "rect": [
-    120,
-    24,
-    134,
-    36
+    204,
+    22,
+    218,
+    34
    ],
    "mau": "#44403c",
    "cua": [
-    127,
-    24
+    211,
+    22
    ],
    "duong": [
     [
-     127,
-     19
+     211,
+     16
     ],
     [
-     92,
-     19
+     176,
+     16
     ],
     [
-     92,
-     34
+     176,
+     -6
     ],
     [
-     11,
-     34
+     50,
+     -6
+    ],
+    [
+     -6,
+     -6
     ]
    ],
    "vai_tro": [
@@ -2938,6 +2968,7 @@
   }
  ],
  "co_so": {
-  "xuong": "Xưởng sản xuất NASA – địa điểm riêng, tách khỏi khối văn phòng (sản xuất, kho, giao nhận)"
+  "vp": "Văn phòng NASA – 1 tầng, 500 m² (25 × 20 m)",
+  "xuong": "Xưởng sản xuất NASA – 5.000 m² (100 × 50 m), địa điểm riêng"
  }
 }
