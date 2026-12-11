@@ -2,7 +2,7 @@
  "phien_ban": "R04",
  "ngay": "2026-12-12",
  "can_cu": "NASA-ST01 Sổ tay quy trình; 14 bản tóm tắt NASA-QT-01…QT-13 (20260821), QT-14 (20260926); DM01",
- "ghi_chu": "Một file dữ liệu dùng chung cho mô hình 3D và để xây AI agent. Toạ độ [x1,y1,x2,y2] tính bằng m, x = đông, y = bắc. 'co_so': 'vp' = Văn phòng NASA 2 tầng, mỗi tầng 500 m² (25 × 20 m), 'tang' 0/1 = tầng 1/2; 'xuong' = Xưởng sản xuất NASA 5.000 m² (100 × 50 m) ở địa điểm riêng; 'dhx' = nhà điều hành xưởng 3 tầng đặt trước xưởng, chứa các phòng điều hành xưởng ('tang' 0/1/2). Kích thước từng cơ sở theo tỷ lệ; khoảng cách giữa hai cơ sở và vị trí đối tác ngoài là minh họa. Mục có 'de_xuat': true là đề xuất của mô hình, chưa có trong quy trình ban hành.",
+ "ghi_chu": "Một file dữ liệu dùng chung cho mô hình 3D và để xây AI agent. Toạ độ [x1,y1,x2,y2] tính bằng m, x = đông, y = bắc. 'co_so': 'vp' = Văn phòng NASA 2 tầng, mỗi tầng 500 m² (25 × 20 m), 'tang' 0/1 = tầng 1/2; 'xuong' = Xưởng sản xuất NASA 5.000 m² (100 × 50 m) ở địa điểm riêng; 'dhx' = nhà điều hành xưởng 3 tầng đặt trước xưởng, chứa các phòng điều hành xưởng ('tang' 0/1/2). Kích thước từng cơ sở theo tỷ lệ; khoảng cách giữa hai cơ sở và vị trí đối tác ngoài là minh họa. Mục có 'de_xuat': true là đề xuất của mô hình, chưa có trong quy trình ban hành. 'phong_lam_viec': phòng ngồi làm việc không phải phòng ban riêng; vai trò có 'ngoi' = id phòng đó thì ngồi ở đó, vẫn thuộc phòng ban gốc.",
  "loai_luong": {
   "doc": {
    "ten": "Hồ sơ, biểu mẫu",
@@ -61,7 +61,8 @@
     {
      "id": "quan_doc",
      "ten": "Quản đốc",
-     "sl": 1
+     "sl": 1,
+     "ngoi": "VPDH"
     },
     {
      "id": "to_truong",
@@ -126,7 +127,8 @@
     {
      "id": "ql_kho",
      "ten": "Quản lý kho",
-     "sl": 1
+     "sl": 1,
+     "ngoi": "VPDH"
     },
     {
      "id": "thu_kho",
@@ -620,7 +622,7 @@
    "ten": "Phòng họp giao ban – dự án",
    "tang": 1,
    "rect": [
-    70,
+    79,
     62,
     90,
     68
@@ -2972,6 +2974,25 @@
  "co_so": {
   "vp": "Văn phòng NASA – 2 tầng, mỗi tầng 500 m² (25 × 20 m)",
   "xuong": "Xưởng sản xuất NASA – 5.000 m² (100 × 50 m), địa điểm riêng",
-  "dhx": "Nhà điều hành xưởng – 3 tầng, đặt trước xưởng sản xuất (24 × 14 m mỗi tầng, minh họa)"
- }
+  "dhx": "Nhà điều hành xưởng – 3 tầng, mỗi tầng 24 × 14 m, đặt trước xưởng sản xuất"
+ },
+ "phong_lam_viec": [
+  {
+   "id": "VPDH",
+   "ten": "Phòng Quản đốc xưởng – Quản lý kho",
+   "co_so": "dhx",
+   "tang": 1,
+   "rect": [
+    70,
+    62,
+    79,
+    68
+   ],
+   "thuoc": [
+    "XUONG",
+    "KHO"
+   ],
+   "ghi_chu": "Chỗ ngồi của quản đốc xưởng (Xưởng sản xuất) và quản lý kho (Kho) tại nhà điều hành xưởng; không phải phòng ban riêng."
+  }
+ ]
 }

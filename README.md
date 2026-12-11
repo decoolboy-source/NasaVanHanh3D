@@ -1,6 +1,6 @@
 # Mô hình 3D vận hành doanh nghiệp NASA – 14 quy trình ISO (R04)
 
-Văn phòng NASA 2 tầng, mỗi tầng 500 m² (25 × 20 m), và xưởng sản xuất 5.000 m² (100 × 50 m) ở địa điểm riêng, có nhà điều hành xưởng 3 tầng phía trước (quản lý công trình, tổ thi công, bảo hành, họp giao ban), minh họa các phòng ban của Công ty TNHH Kỹ thuật và Thương mại Dịch vụ NASA theo Sổ tay quy trình NASA-ST01 (bản chưa ban hành, hiệu lực dự kiến 01/01/2027). Nhân viên theo vai trò di chuyển giữa các phòng, mang hồ sơ, tiền, vật tư, tờ trình duyệt đúng theo các bước QT-01 → QT-14. Mô hình là nền để xây AI agent hỗ trợ từng phòng ban.
+Văn phòng NASA 2 tầng, mỗi tầng 500 m² (25 × 20 m), và xưởng sản xuất 5.000 m² (100 × 50 m) ở địa điểm riêng, có nhà điều hành xưởng 3 tầng phía trước, mỗi tầng 24 × 14 m (quản lý công trình, tổ thi công, bảo hành, họp giao ban, quản đốc xưởng và quản lý kho; tầng 3 để trống), minh họa các phòng ban của Công ty TNHH Kỹ thuật và Thương mại Dịch vụ NASA theo Sổ tay quy trình NASA-ST01 (bản chưa ban hành, hiệu lực dự kiến 01/01/2027). Nhân viên theo vai trò di chuyển giữa các phòng, mang hồ sơ, tiền, vật tư, tờ trình duyệt đúng theo các bước QT-01 → QT-14. Mô hình là nền để xây AI agent hỗ trợ từng phòng ban.
 
 **Xem trực tuyến:** https://decoolboy-source.github.io/NasaVanHanh3D/ (mở bằng Chrome; giữ chuột trái để xoay, chuột phải để dời, cuộn để phóng to; bấm vào phòng để xem chức năng và đề xuất agent).
 
