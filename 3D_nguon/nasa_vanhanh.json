@@ -1,8 +1,8 @@
 {
- "phien_ban": "R01",
+ "phien_ban": "R02",
  "ngay": "2026-12-11",
  "can_cu": "NASA-ST01 Sổ tay quy trình; 14 bản tóm tắt NASA-QT-01…QT-13 (20260821), QT-14 (20260926); DM01",
- "ghi_chu": "Một file dữ liệu dùng chung cho mô hình 3D và để xây AI agent. Toạ độ phòng [x1,y1,x2,y2] tính bằng m, x = đông, y = bắc; tầng 0/1 = tầng 1/2. Mục có 'de_xuat': true là đề xuất của mô hình, chưa có trong quy trình ban hành.",
+ "ghi_chu": "Một file dữ liệu dùng chung cho mô hình 3D và để xây AI agent. Toạ độ phòng [x1,y1,x2,y2] tính bằng m, x = đông, y = bắc; tầng 0/1 = tầng 1/2 của khối văn phòng. Phòng có 'co_so': 'xuong' nằm ở xưởng sản xuất – địa điểm riêng, tách khỏi khối văn phòng (khoảng cách giữa hai nơi là minh họa, không theo tỷ lệ). Mục có 'de_xuat': true là đề xuất của mô hình, chưa có trong quy trình ban hành.",
  "loai_luong": {
   "doc": {
    "ten": "Hồ sơ, biểu mẫu",
@@ -30,8 +30,8 @@
   }
  },
  "tang": [
-  "Tầng 1 – Sản xuất, kho, giao nhận, dịch vụ, công trường, lưu trữ",
-  "Tầng 2 – Ban giám đốc, kinh doanh, kỹ thuật, dự án, mua hàng, kế toán, AI"
+  "Văn phòng · Tầng 1 – Sảnh, dịch vụ – bảo hành, quản lý công trình, tổ thi công, lưu trữ tài liệu, họp giao ban",
+  "Văn phòng · Tầng 2 – Ban giám đốc, kinh doanh, kỹ thuật, dự án, mua hàng, kế toán, AI"
  ],
  "phong_ban": [
   {
@@ -40,9 +40,9 @@
    "tang": 0,
    "rect": [
     6,
-    0,
+    100,
     32,
-    13
+    113
    ],
    "mau": "#b91c1c",
    "chu_tri": [
@@ -97,7 +97,8 @@
      "Phiếu nhập kho thành phẩm"
     ],
     "nguoi_duyet": "Quản đốc ký phiếu; QC quyết định đạt/không đạt"
-   }
+   },
+   "co_so": "xuong"
   },
   {
    "id": "KHO",
@@ -105,9 +106,9 @@
    "tang": 0,
    "rect": [
     32,
-    0,
+    100,
     52,
-    13
+    113
    ],
    "mau": "#0e7490",
    "chu_tri": [
@@ -155,7 +156,8 @@
      "Danh sách cần mua"
     ],
     "nguoi_duyet": "Quản lý kho"
-   }
+   },
+   "co_so": "xuong"
   },
   {
    "id": "GIAONHAN",
@@ -163,9 +165,9 @@
    "tang": 0,
    "rect": [
     52,
-    0,
+    100,
     66,
-    13
+    113
    ],
    "mau": "#15803d",
    "chu_tri": [
@@ -197,7 +199,8 @@
      "QT08-BM01"
     ],
     "nguoi_duyet": "Quản lý kho"
-   }
+   },
+   "co_so": "xuong"
   },
   {
    "id": "SANH",
@@ -238,10 +241,10 @@
    "ten": "Dịch vụ – bảo trì, bảo hành",
    "tang": 0,
    "rect": [
-    16,
-    17,
-    32,
-    30
+    30,
+    0,
+    56,
+    13
    ],
    "mau": "#0d9488",
    "chu_tri": [
@@ -284,7 +287,7 @@
    "ten": "Phòng Quản lý công trình",
    "tang": 0,
    "rect": [
-    32,
+    16,
     17,
     50,
     30
@@ -340,10 +343,10 @@
    "ten": "Tổ thi công – thủ kho công trình",
    "tang": 0,
    "rect": [
-    50,
-    17,
-    64,
-    30
+    56,
+    0,
+    84,
+    13
    ],
    "mau": "#9f1239",
    "chu_tri": [],
@@ -608,7 +611,7 @@
    "ten": "Phòng họp giao ban – dự án",
    "tang": 0,
    "rect": [
-    64,
+    50,
     17,
     84,
     30
@@ -820,9 +823,9 @@
    "ten": "Kiểm soát tài liệu – lưu trữ",
    "tang": 0,
    "rect": [
-    66,
+    6,
     0,
-    84,
+    30,
     13
    ],
    "mau": "#0f766e",
@@ -2933,5 +2936,8 @@
    "bm": "QT14-BM04",
    "nd": "Báo cáo công việc tuần của phòng"
   }
- ]
+ ],
+ "co_so": {
+  "xuong": "Xưởng sản xuất NASA – địa điểm riêng, tách khỏi khối văn phòng (sản xuất, kho, giao nhận)"
+ }
 }
