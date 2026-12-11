@@ -55,7 +55,7 @@ body.info aside{display:block}aside .tb{display:table;position:static;width:100%
 <h4>Chú giải luồng</h4><div id="lg"></div>
 <div class="lgd"><i style="background:#16a34a"></i>Phòng đã có skill AI hỗ trợ</div><div class="lgd"><i style="background:#94a3b8"></i>Chưa có skill – cần xây agent</div>
 <div class="lgd pp">Chữ tím: đề xuất, chưa có trong quy trình ban hành</div>
-<div class="note">Bố trí phòng là sơ đồ minh họa để thể hiện liên kết, không phải mặt bằng thực tế; khoảng cách giữa văn phòng và xưởng không theo tỷ lệ. Xưởng sản xuất (địa điểm riêng): xưởng, kho vật tư – thành phẩm, giao nhận. Văn phòng tầng 1: sảnh, bảo hành, quản lý công trình, tổ thi công, lưu trữ tài liệu, phòng họp giao ban; tầng 2: ban giám đốc, kinh doanh, kỹ thuật, mua hàng, ban dự án, kế toán, trung tâm AI. Máy tính: giữ chuột trái để xoay, chuột phải để dời, cuộn để phóng to. Điện thoại: 1 ngón xoay, 2 ngón phóng to và dời.</div>
+<div class="note">Bố trí phòng là sơ đồ minh họa để thể hiện liên kết, không phải mặt bằng thực tế; khoảng cách giữa văn phòng và xưởng không theo tỷ lệ; nhà phố, nhà máy lân cận chỉ là bối cảnh minh họa. Xưởng sản xuất (địa điểm riêng): xưởng, kho vật tư – thành phẩm, giao nhận. Văn phòng tầng 1: sảnh, bảo hành, quản lý công trình, tổ thi công, lưu trữ tài liệu, phòng họp giao ban; tầng 2: ban giám đốc, kinh doanh, kỹ thuật, mua hàng, ban dự án, kế toán, trung tâm AI. Máy tính: giữ chuột trái để xoay, chuột phải để dời, cuộn để phóng to. Điện thoại: 1 ngón xoay, 2 ngón phóng to và dời.</div>
 </aside>
 <nav><div class="vws"><button data-v="iso" class="on">Phối cảnh</button><button data-v="f0">Tầng 1</button><button data-v="f1">Tầng 2</button><button data-v="xs">Xưởng SX</button><button data-v="ct">Công trường</button><button data-v="all">Toàn cảnh</button></div><span class="sep"></span>
 <div class="tgs"><button id="ti">Thông tin</button><button id="tx" class="on">Tách tầng</button><button id="tw">Vách cao</button><button id="ta" class="on">Luồng</button><button id="tl" class="on">Chữ</button></div><span class="sep"></span>
@@ -1181,16 +1181,40 @@ const ST=[0].map(f=>{const g=new THREE.Group();S.add(g);const m=M('#a8b3c2');con
 {const sp=sprite([['Cầu thang bộ','#14202e']],'#64748b',1.5);sp.position.set(3,2.6,-24);FL[0].lab.add(sp)}
 
 /* ---------- bên ngoài ---------- */
-{const gr=new THREE.Mesh(new THREE.PlaneGeometry(310,230),M('#c9cfc2'));gr.rotation.x=-Math.PI/2;gr.position.set(52,-0.4,-32);S.add(gr);
- const rd=M('#8a8f96');box(S,-10,-10,112,-6,-.39,-.36,rd);box(S,-10,-18,-6,119,-.39,-.36,rd);box(S,-10,32,94,36,-.39,-.36,rd);box(S,90,-6,94,94,-.39,-.36,rd);box(S,125,16,129,24,-.39,-.36,rd);
+{const gr=new THREE.Mesh(new THREE.PlaneGeometry(330,270),M('#c9cfc2'));gr.rotation.x=-Math.PI/2;gr.position.set(52,-0.4,-38);S.add(gr);
+ const rd=M('#8a8f96');box(S,-10,-10,112,-6,-.39,-.36,rd);box(S,-10,-18,-6,128,-.39,-.36,rd);box(S,-10,32,94,36,-.39,-.36,rd);box(S,90,-6,94,94,-.39,-.36,rd);box(S,125,16,129,24,-.39,-.36,rd);
  /* xưởng sản xuất – địa điểm riêng */
  box(S,-12,88,96,121,-.398,-.392,M('#d9d2c0'));box(S,-6,90,94,94,-.39,-.36,rd);box(S,57,94,61,100,-.39,-.36,rd);box(S,-6,113,6,117,-.39,-.36,rd);
  const fc=M('#7c8796');for(const [a,b,c,e] of [[-12,121,96,121.15],[-12,88,-10,88.15],[-6,88,90,88.15],[94,88,96,88.15],[-12,88,-11.85,121],[95.85,88,96,121]])box(S,a,b,c,e,0,1.3,fc);
  const cone=new THREE.ConeGeometry(1.5,4.2,8),tm=M('#5f8a4f'),tk=M('#7c5a3a');
- for(let y=44;y<=82;y+=7.6)for(let x=-2+((y/7.6|0)%2)*4;x<=86;x+=8.5){const t=new THREE.Mesh(cone,tm);t.position.set(x,2.6,-y);S.add(t);box(S,x-.25,y-.25,x+.25,y+.25,0,.6,tk)}
- {const a=sprite([['XƯỞNG SẢN XUẤT NASA','#9a3412'],['Địa điểm riêng · xưởng, kho, giao nhận','#4a5a6c']],'#9a3412',4.4);a.position.set(36,9,-121);FL[0].lab.add(a);
+ const tree=(x,y)=>{const t=new THREE.Mesh(cone,tm);t.position.set(x,2.6,-y);S.add(t);box(S,x-.25,y-.25,x+.25,y+.25,0,.6,tk)};
+ /* bối cảnh minh họa: khu phố quanh trụ sở văn phòng */
+ const GL=M('#5b7186'),RF=M('#9aa5b1');
+ const bld=(x1,y1,x2,y2,h,c)=>{box(S,x1,y1,x2,y2,0,h,M(c));for(let z=2.2;z<h-.8;z+=3.2)box(S,x1-.06,y1-.06,x2+.06,y2+.06,z,z+1.1,GL);box(S,x1+1,y1+1,Math.min(x2-1,x1+4),Math.min(y2-1,y1+4),h,h+1.2,RF)};
+ const PAL=['#e8e1d4','#d9e2ea','#efe6da','#dcd6cc','#e4e9ee','#f1ece4'];
+ for(let i=0,x=1;x<=82;x+=8,i++)bld(x,-27,x+7,-15,5.5+(i*37%4),PAL[i%6]);
+ box(S,-6,57,94,61,-.39,-.36,rd);
+ for(const [r,y1,y2] of [[0,41,55],[1,63,77]])for(let i=0,x=1;x<=80;x+=16,i++)bld(x,y1,x+13,y2,r?6+((i*5)%3)*2.5:9+((i*5)%4)*3,PAL[(i+r*2)%6]);
+ for(let y=40;y<=84;y+=8)tree(-3.2,y);for(let x=4;x<=88;x+=9)tree(x,-12.2);
+ /* bối cảnh minh họa: khu công nghiệp quanh xưởng */
+ box(S,-46,80,144,154,-.399,-.396,M('#cfcac0'));box(S,-46,82,144,86,-.39,-.36,rd);box(S,-46,124,144,128,-.39,-.36,rd);box(S,108,86,112,124,-.39,-.36,rd);
+ const fac=(x1,y1,x2,y2,h,c,rc)=>{box(S,x1,y1,x2,y2,0,h,M(c));box(S,x1,y1,x2,y2,h*.55,h*.55+.5,M('#7f93a8'));const cy=(y1+y2)/2,hw=(y2-y1)/2,rise=Math.min(3,hw*.3),L=Math.hypot(hw,rise),a=Math.atan2(rise,hw),m=M(rc);
+  for(const s of [1,-1]){const r=new THREE.Mesh(BOX,m);r.scale.set(x2-x1+.6,.25,L+.4);r.position.set((x1+x2)/2,h+rise/2,-(cy-s*hw/2));r.rotation.x=-s*a;S.add(r)}};
+ fac(-42,94,-16,118,8,'#e7e2d8','#6b8fb3');fac(98,94,106,120,7,'#dde3ea','#8a9aab');fac(114,92,140,120,9,'#ece7dd','#5f8fa8');
+ fac(-40,132,4,150,10,'#e3ddd2','#7c9bb8');fac(12,132,56,150,8,'#e9e4da','#6b8fb3');fac(64,132,104,150,11,'#dfe5ea','#5b7f9c');fac(112,132,140,150,8,'#e6e1d6','#8a9aab');
+ {const tkm=new THREE.Mesh(new THREE.CylinderGeometry(2.2,2.2,9,16),M('#cbd5e1'));tkm.position.set(100,4.5,-141);S.add(tkm);const ch=new THREE.Mesh(new THREE.CylinderGeometry(.7,.9,16,12),M('#94a3b8'));ch.position.set(-34,8,-146);S.add(ch)}
+ box(S,-20,82.2,-19.4,82.8,0,6,fc);box(S,-12.6,82.2,-12,82.8,0,6,fc);box(S,-20,82.2,-12,82.8,5,6,M('#0a6ebd'));
+ /* xưởng NASA: khung thép, mái tôn trong suốt để vẫn thấy bên trong */
+ {const st=M('#64748b'),H=8,ridge=10.4,rf=new THREE.MeshLambertMaterial({color:'#93c5fd',transparent:true,opacity:.16,depthWrite:false});
+  for(let x=6;x<=66;x+=10){box(S,x-.2,99.8,x+.2,100.2,0,H,st);box(S,x-.2,116.8,x+.2,117.2,0,H,st);
+   for(const [ya,yb] of [[100,108.5],[117,108.5]]){const A=new THREE.Vector3(x,H,-ya),B=new THREE.Vector3(x,ridge,-yb);const b=new THREE.Mesh(BOX,st);b.scale.set(.22,.22,A.distanceTo(B));b.position.copy(A).add(B).multiplyScalar(.5);b.lookAt(B);S.add(b)}}
+  box(S,6,99.85,66,100.15,H-.25,H,st);box(S,6,116.85,66,117.15,H-.25,H,st);box(S,6,108.35,66,108.65,ridge-.25,ridge,st);
+  const L=Math.hypot(8.5,ridge-H),a=Math.atan2(ridge-H,8.5);for(const s of [1,-1]){const r=new THREE.Mesh(BOX,rf);r.scale.set(60.6,.08,L);r.position.set(36,(H+ridge)/2,-(108.5-s*4.25));r.rotation.x=-s*a;r.renderOrder=2;S.add(r)}
+  }
+ {const a=sprite([['XƯỞNG SẢN XUẤT NASA','#9a3412'],['Địa điểm riêng · xưởng, kho, giao nhận','#4a5a6c']],'#9a3412',4.4);a.position.set(36,15,-121);FL[0].lab.add(a);
   const b=sprite([['KHỐI VĂN PHÒNG NASA','#0a6ebd'],['2 tầng · điều hành, kinh doanh, kỹ thuật, dự án, dịch vụ','#4a5a6c']],'#0a6ebd',4.4);b.position.set(42,6,12);FL[0].lab.add(b);
-  const c=sprite([['Hai địa điểm khác nhau','#14202e'],['Khoảng cách minh họa, không theo tỷ lệ','#4a5a6c']],'#64748b',2.8);c.position.set(42,7,-62);FL[0].lab.add(c)}}
+  const c=sprite([['Trụ sở văn phòng ↔ xưởng ở khu công nghiệp','#14202e'],['Hai địa điểm khác nhau · khoảng cách minh họa, không theo tỷ lệ','#4a5a6c']],'#64748b',2.8);c.position.set(42,24,-59);FL[0].lab.add(c);
+  const e=sprite([['KHU CÔNG NGHIỆP','#14202e'],['Nhà máy lân cận minh họa','#4a5a6c']],'#0a6ebd',2.6);e.position.set(-16,10,-83);FL[0].lab.add(e)}}
 for(const d of D.phong_ban){if(!d.ngoai)continue;const [x1,y1,x2,y2]=d.rect;
  if(d.id==='CONGTRUONG'){box(S,x1,y1,x2,y2,-.36,-.2,M('#b8ad99'));const m=M('#e6edf5'),c=M('#94a3b8');
   for(const [x,y] of [[106,-10],[128,-10],[106,10],[128,10],[117,-10],[117,10]])box(S,x-.2,y-.2,x+.2,y+.2,0,5,c);box(S,106,-10,128,-9.8,0,4,m);box(S,106,-10,106.2,10,0,4,m);box(S,106,9.8,118,10,0,4,m);box(S,112,-4,122,4,0,.2,M('#cbd5e1'));
@@ -1314,7 +1338,7 @@ function showDept(id){const d=DEP[id];sel=id;const ins=D.luong.filter(l=>l.den==
 document.addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;if(c.dataset.q)setQT(c.dataset.q);if(c.dataset.d)showDept(c.dataset.d)});
 $('#qt').onchange=e=>setQT(e.target.value);
 
-const VW={iso:()=>[[-30,fh+56,92],[52,fh*.55,-14]],all:()=>[[-95,175,150],[48,0,-50]],xs:()=>[[44,78,-28],[44,0,-104]],ct:()=>[[92,38,42],[116,0,0]],
+const VW={iso:()=>[[-30,fh+56,92],[52,fh*.55,-14]],all:()=>[[-105,195,165],[48,0,-62]],xs:()=>[[44,92,-52],[44,0,-106]],ct:()=>[[92,38,42],[116,0,0]],
  f0:()=>[[50,84,56],[50,0,-16]],f1:()=>[[50,fh+84,56],[50,fh,-16]]};
 let cur='iso';function view(k){cur=k;maxF=k[0]==='f'?+k[1]:1;const [p,t]=VW[k]();const f=C.aspect<1?Math.min(1.8,.75/C.aspect):1;
  C.position.set(t[0]+(p[0]-t[0])*f,t[1]+(p[1]-t[1])*f,t[2]+(p[2]-t[2])*f);ctl.target.set(...t);ctl.update()}
